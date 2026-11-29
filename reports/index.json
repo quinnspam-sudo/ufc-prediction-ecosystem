@@ -1149,10 +1149,10 @@
     },
     "Andrey Pulyaev vs Damian Pinas": {
       "win_probability": {
-        "fighter_a_pct": 29.09,
-        "fighter_b_pct": 70.91,
-        "draw_pct": 2.61,
-        "calibration_shrink_applied": 0.7
+        "fighter_a_pct": 40.32,
+        "fighter_b_pct": 59.68,
+        "draw_pct": 3.53,
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,
@@ -2917,10 +2917,10 @@
     },
     "Damian Pinas vs Baisangur Susurkaev": {
       "win_probability": {
-        "fighter_a_pct": 40.1,
-        "fighter_b_pct": 59.9,
-        "draw_pct": 0.36,
-        "calibration_shrink_applied": 0.3
+        "fighter_a_pct": 38.29,
+        "fighter_b_pct": 61.71,
+        "draw_pct": 0.57,
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,

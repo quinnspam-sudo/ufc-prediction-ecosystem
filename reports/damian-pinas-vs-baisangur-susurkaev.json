@@ -5,12 +5,12 @@
     "scheduled_rounds": 3,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 2.528,
+    "avg_rounds_simulated": 2.538,
     "fighter_a_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": false,
-      "withdrawn": false,
-      "injury_note": "",
+      "withdrawn": true,
+      "injury_note": "Baisangur Susurkaev Withdraws From Damian Pinas Fight After Breaking Foot - Yahoo Sports",
       "stats_approx": false,
       "needs_real_stats": false
     },
@@ -24,49 +24,49 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 40.1,
-    "fighter_b_pct": 59.9,
-    "draw_pct": 0.36,
-    "calibration_shrink_applied": 0.3
+    "fighter_a_pct": 38.29,
+    "fighter_b_pct": 61.71,
+    "draw_pct": 0.57,
+    "calibration_shrink_applied": 0.35
   },
   "consensus_forecast": {
     "applied": false,
     "model_weight": 1.0,
-    "fighter_a_pct": 17.0,
-    "fighter_b_pct": 83.0,
+    "fighter_a_pct": 16.55,
+    "fighter_b_pct": 83.45,
     "market_devig_a_pct": null
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 14.55,
-      "Submission": 2.12,
-      "Unanimous Decision": 0.13,
-      "Split/Majority Decision": 0.14
+      "KO/TKO": 13.84,
+      "Submission": 2.19,
+      "Unanimous Decision": 0.16,
+      "Split/Majority Decision": 0.27
     },
     "fighter_b": {
-      "KO/TKO": 14.61,
-      "Submission": 12.96,
-      "Unanimous Decision": 54.39,
-      "Split/Majority Decision": 0.74
+      "KO/TKO": 14.92,
+      "Submission": 12.98,
+      "Unanimous Decision": 54.04,
+      "Split/Majority Decision": 1.03
     }
   },
   "fight_level": {
-    "ko_tko_pct": 29.16,
-    "submission_pct": 15.08,
-    "decision_pct": 55.4,
-    "goes_the_distance_pct": 55.76,
-    "expected_fight_minutes": 11.53
+    "ko_tko_pct": 28.76,
+    "submission_pct": 15.17,
+    "decision_pct": 55.5,
+    "goes_the_distance_pct": 56.07,
+    "expected_fight_minutes": 11.59
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 595,
-      "round_2": 568,
-      "round_3": 504
+      "round_1": 551,
+      "round_2": 554,
+      "round_3": 498
     },
     "fighter_b": {
-      "round_1": 1028,
-      "round_2": 910,
-      "round_3": 819
+      "round_1": 1018,
+      "round_2": 931,
+      "round_3": 841
     }
   },
   "value_betting": {
@@ -74,10 +74,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 40.1,
-      "edge_pct": -12.28,
-      "consensus_edge_pct": -35.38,
-      "kelly_fraction_full": -0.2579,
+      "model_win_prob_pct": 38.29,
+      "edge_pct": -14.09,
+      "consensus_edge_pct": -35.83,
+      "kelly_fraction_full": -0.2959,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -87,11 +87,11 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 59.9,
-      "edge_pct": 7.52,
-      "consensus_edge_pct": 30.62,
-      "kelly_fraction_full": 0.1579,
-      "kelly_fraction_half": 0.0789,
+      "model_win_prob_pct": 61.71,
+      "edge_pct": 9.33,
+      "consensus_edge_pct": 31.06,
+      "kelly_fraction_full": 0.1959,
+      "kelly_fraction_half": 0.0979,
       "model_sees_value": true,
       "consensus_agrees": true,
       "value_bet": false
