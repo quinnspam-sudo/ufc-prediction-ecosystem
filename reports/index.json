@@ -3029,6 +3029,42 @@
         "fighter_b": false
       },
       "report_file": "reports/roque-concei-o-vs-nilson-rojas.json"
+    },
+    "Robert Bryczek vs Anvarbek Daniyalbekov": {
+      "win_probability": {
+        "fighter_a_pct": 49.59,
+        "fighter_b_pct": 50.41,
+        "draw_pct": 7.45
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/robert-bryczek-vs-anvarbek-daniyalbekov.json"
+    },
+    "Chris Gutierrez vs Cody Haddon": {
+      "win_probability": {
+        "fighter_a_pct": 49.73,
+        "fighter_b_pct": 50.27,
+        "draw_pct": 7.6
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/chris-gutierrez-vs-cody-haddon.json"
+    },
+    "Chris Padilla vs Chase Hooper": {
+      "win_probability": {
+        "fighter_a_pct": 37.66,
+        "fighter_b_pct": 62.34,
+        "draw_pct": 6.0
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/chris-padilla-vs-chase-hooper.json"
     }
   }
 }

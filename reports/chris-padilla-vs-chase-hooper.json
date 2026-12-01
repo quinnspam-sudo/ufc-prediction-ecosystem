@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Chris Padilla",
+    "fighter_b": "Chase Hooper",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.557,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": true,
+      "withdrawn": false,
+      "injury_note": "Chase Hooper misses weight for first time at UFC Oklahoma City - Yardbarker",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 37.66,
+    "fighter_b_pct": 62.34,
+    "draw_pct": 6.0
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 37.66,
+    "fighter_b_pct": 62.34,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 8.7,
+      "Submission": 8.15,
+      "Unanimous Decision": 12.55,
+      "Split/Majority Decision": 6.0
+    },
+    "fighter_b": {
+      "KO/TKO": 7.55,
+      "Submission": 17.05,
+      "Unanimous Decision": 26.8,
+      "Split/Majority Decision": 7.2
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 16.25,
+    "submission_pct": 25.2,
+    "decision_pct": 52.55,
+    "goes_the_distance_pct": 58.55,
+    "expected_fight_minutes": 11.75
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 118,
+      "round_2": 118,
+      "round_3": 101
+    },
+    "fighter_b": {
+      "round_1": 189,
+      "round_2": 155,
+      "round_3": 148
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 37.66,
+      "edge_pct": -14.72,
+      "consensus_edge_pct": -14.72,
+      "kelly_fraction_full": -0.3091,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 62.34,
+      "edge_pct": 9.96,
+      "consensus_edge_pct": 9.96,
+      "kelly_fraction_full": 0.2091,
+      "kelly_fraction_half": 0.1046,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}
