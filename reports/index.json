@@ -2311,10 +2311,10 @@
     },
     "Baisangur Susurkaev vs Donte Johnson": {
       "win_probability": {
-        "fighter_a_pct": 55.81,
-        "fighter_b_pct": 44.19,
-        "draw_pct": 4.49,
-        "calibration_shrink_applied": 0.3
+        "fighter_a_pct": 55.85,
+        "fighter_b_pct": 44.15,
+        "draw_pct": 5.17,
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,
@@ -2917,9 +2917,9 @@
     },
     "Damian Pinas vs Baisangur Susurkaev": {
       "win_probability": {
-        "fighter_a_pct": 38.29,
-        "fighter_b_pct": 61.71,
-        "draw_pct": 0.57,
+        "fighter_a_pct": 38.48,
+        "fighter_b_pct": 61.52,
+        "draw_pct": 1.21,
         "calibration_shrink_applied": 0.35
       },
       "value_flags": {
@@ -2930,10 +2930,10 @@
     },
     "Kyler Phillips vs Ethyn Ewing": {
       "win_probability": {
-        "fighter_a_pct": 38.88,
-        "fighter_b_pct": 61.12,
+        "fighter_a_pct": 37.03,
+        "fighter_b_pct": 62.97,
         "draw_pct": 0.1,
-        "calibration_shrink_applied": 0.3
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,
@@ -2943,10 +2943,10 @@
     },
     "Brandon Moreno vs Charles Johnson": {
       "win_probability": {
-        "fighter_a_pct": 52.67,
-        "fighter_b_pct": 47.33,
+        "fighter_a_pct": 53.12,
+        "fighter_b_pct": 46.88,
         "draw_pct": 7.83,
-        "calibration_shrink_applied": 0.3
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,
