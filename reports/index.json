@@ -2904,10 +2904,10 @@
     },
     "Junior Tafa vs Quentin Pasley": {
       "win_probability": {
-        "fighter_a_pct": 40.26,
-        "fighter_b_pct": 59.74,
+        "fighter_a_pct": 38.64,
+        "fighter_b_pct": 61.36,
         "draw_pct": 0.0,
-        "calibration_shrink_applied": 0.3
+        "calibration_shrink_applied": 0.35
       },
       "value_flags": {
         "fighter_a": false,
