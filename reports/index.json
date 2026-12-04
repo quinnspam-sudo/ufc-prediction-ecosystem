@@ -3065,6 +3065,19 @@
         "fighter_b": false
       },
       "report_file": "reports/chris-padilla-vs-chase-hooper.json"
+    },
+    "Israel Adesanya vs Roman Kopylov": {
+      "win_probability": {
+        "fighter_a_pct": 44.22,
+        "fighter_b_pct": 55.78,
+        "draw_pct": 4.5,
+        "calibration_shrink_applied": 0.35
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/israel-adesanya-vs-roman-kopylov.json"
     }
   }
 }
