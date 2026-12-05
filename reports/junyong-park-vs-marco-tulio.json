@@ -24,36 +24,36 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 70.65,
-    "fighter_b_pct": 29.35,
-    "draw_pct": 0.02,
-    "calibration_shrink_applied": 0.7
+    "fighter_a_pct": 58.85,
+    "fighter_b_pct": 41.15,
+    "draw_pct": 0.01,
+    "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
     "applied": false,
     "model_weight": 1.0,
-    "fighter_a_pct": 79.5,
-    "fighter_b_pct": 20.5,
+    "fighter_a_pct": 79.51,
+    "fighter_b_pct": 20.49,
     "market_devig_a_pct": null
   },
   "method_of_victory_matrix": {
     "fighter_a": {
       "KO/TKO": 8.61,
       "Submission": 26.57,
-      "Unanimous Decision": 44.25,
-      "Split/Majority Decision": 0.05
+      "Unanimous Decision": 44.32,
+      "Split/Majority Decision": 0.0
     },
     "fighter_b": {
       "KO/TKO": 17.28,
       "Submission": 3.21,
       "Unanimous Decision": 0.0,
-      "Split/Majority Decision": 0.01
+      "Split/Majority Decision": 0.0
     }
   },
   "fight_level": {
     "ko_tko_pct": 25.89,
     "submission_pct": 29.78,
-    "decision_pct": 44.31,
+    "decision_pct": 44.32,
     "goes_the_distance_pct": 44.33,
     "expected_fight_minutes": 10.43
   },
@@ -74,11 +74,11 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 70.65,
-      "edge_pct": 18.27,
-      "consensus_edge_pct": 27.11,
-      "kelly_fraction_full": 0.3837,
-      "kelly_fraction_half": 0.1918,
+      "model_win_prob_pct": 58.85,
+      "edge_pct": 6.47,
+      "consensus_edge_pct": 27.13,
+      "kelly_fraction_full": 0.1359,
+      "kelly_fraction_half": 0.068,
       "model_sees_value": true,
       "consensus_agrees": true,
       "value_bet": false
@@ -87,10 +87,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 29.35,
-      "edge_pct": -23.03,
-      "consensus_edge_pct": -31.88,
-      "kelly_fraction_full": -0.4836,
+      "model_win_prob_pct": 41.15,
+      "edge_pct": -11.23,
+      "consensus_edge_pct": -31.89,
+      "kelly_fraction_full": -0.2359,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,

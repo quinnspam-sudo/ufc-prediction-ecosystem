@@ -24,10 +24,10 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 38.94,
-    "fighter_b_pct": 61.06,
+    "fighter_a_pct": 40.52,
+    "fighter_b_pct": 59.48,
     "draw_pct": 0.0,
-    "calibration_shrink_applied": 0.35
+    "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
     "applied": true,
@@ -46,8 +46,8 @@
     "fighter_b": {
       "KO/TKO": 11.86,
       "Submission": 13.92,
-      "Unanimous Decision": 55.76,
-      "Split/Majority Decision": 0.05
+      "Unanimous Decision": 55.81,
+      "Split/Majority Decision": 0.0
     }
   },
   "fight_level": {
@@ -74,12 +74,12 @@
       "market_moneyline": 154,
       "market_decimal_odds": 2.54,
       "market_implied_prob_pct": 39.37,
-      "model_win_prob_pct": 38.94,
-      "edge_pct": -0.43,
+      "model_win_prob_pct": 40.52,
+      "edge_pct": 1.15,
       "consensus_edge_pct": -1.62,
-      "kelly_fraction_full": -0.007,
-      "kelly_fraction_half": 0.0,
-      "model_sees_value": false,
+      "kelly_fraction_full": 0.019,
+      "kelly_fraction_half": 0.0095,
+      "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
     },
@@ -87,10 +87,10 @@
       "market_moneyline": -185,
       "market_decimal_odds": 1.541,
       "market_implied_prob_pct": 64.91,
-      "model_win_prob_pct": 61.06,
-      "edge_pct": -3.86,
+      "model_win_prob_pct": 59.48,
+      "edge_pct": -5.44,
       "consensus_edge_pct": -2.67,
-      "kelly_fraction_full": -0.1099,
+      "kelly_fraction_full": -0.1549,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,

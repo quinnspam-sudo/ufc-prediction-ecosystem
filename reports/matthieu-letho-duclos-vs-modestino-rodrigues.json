@@ -24,10 +24,10 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 25.04,
-    "fighter_b_pct": 74.95,
+    "fighter_a_pct": 39.3,
+    "fighter_b_pct": 60.7,
     "draw_pct": 0.0,
-    "calibration_shrink_applied": 0.7
+    "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
     "applied": false,
@@ -74,10 +74,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 25.04,
-      "edge_pct": -27.34,
+      "model_win_prob_pct": 39.3,
+      "edge_pct": -13.08,
       "consensus_edge_pct": -38.03,
-      "kelly_fraction_full": -0.5741,
+      "kelly_fraction_full": -0.2746,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -87,11 +87,11 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 74.95,
-      "edge_pct": 22.57,
+      "model_win_prob_pct": 60.7,
+      "edge_pct": 8.31,
       "consensus_edge_pct": 33.27,
-      "kelly_fraction_full": 0.4741,
-      "kelly_fraction_half": 0.237,
+      "kelly_fraction_full": 0.1746,
+      "kelly_fraction_half": 0.0873,
       "model_sees_value": true,
       "consensus_agrees": true,
       "value_bet": false
