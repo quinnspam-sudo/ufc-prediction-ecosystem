@@ -683,10 +683,10 @@
     },
     "Islam Makhachev vs Ian Machado Garry": {
       "win_probability": {
-        "fighter_a_pct": 59.46,
-        "fighter_b_pct": 40.54,
-        "draw_pct": 1.15,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 58.22,
+        "fighter_b_pct": 41.78,
+        "draw_pct": 0.88,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -1175,10 +1175,10 @@
     },
     "Roman Kopylov vs Ateba Gautier": {
       "win_probability": {
-        "fighter_a_pct": 38.81,
-        "fighter_b_pct": 61.19,
+        "fighter_a_pct": 45.21,
+        "fighter_b_pct": 54.79,
         "draw_pct": 5.17,
-        "calibration_shrink_applied": 0.7
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -2865,9 +2865,9 @@
     },
     "Yaroslav Amosov vs Ian Machado Garry": {
       "win_probability": {
-        "fighter_a_pct": 61.21,
-        "fighter_b_pct": 38.79,
-        "draw_pct": 0.42,
+        "fighter_a_pct": 61.26,
+        "fighter_b_pct": 38.74,
+        "draw_pct": 0.11,
         "calibration_shrink_applied": 0.3
       },
       "value_flags": {
@@ -2878,10 +2878,10 @@
     },
     "Israel Adesanya vs Shara Magomedov": {
       "win_probability": {
-        "fighter_a_pct": 41.44,
-        "fighter_b_pct": 58.56,
-        "draw_pct": 1.95,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 42.46,
+        "fighter_b_pct": 57.54,
+        "draw_pct": 1.72,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -2969,10 +2969,10 @@
     },
     "Charles Oliveira vs Diego Lopes": {
       "win_probability": {
-        "fighter_a_pct": 56.35,
-        "fighter_b_pct": 43.65,
+        "fighter_a_pct": 55.45,
+        "fighter_b_pct": 44.55,
         "draw_pct": 2.29,
-        "calibration_shrink_applied": 0.35
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -3068,9 +3068,9 @@
     },
     "Israel Adesanya vs Roman Kopylov": {
       "win_probability": {
-        "fighter_a_pct": 45.04,
-        "fighter_b_pct": 54.96,
-        "draw_pct": 4.5,
+        "fighter_a_pct": 44.77,
+        "fighter_b_pct": 55.23,
+        "draw_pct": 4.14,
         "calibration_shrink_applied": 0.3
       },
       "value_flags": {

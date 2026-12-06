@@ -24,9 +24,9 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 45.04,
-    "fighter_b_pct": 54.96,
-    "draw_pct": 4.5,
+    "fighter_a_pct": 44.77,
+    "fighter_b_pct": 55.23,
+    "draw_pct": 4.14,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
@@ -38,23 +38,23 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 18.2,
+      "KO/TKO": 18.22,
       "Submission": 5.05,
-      "Unanimous Decision": 5.05,
-      "Split/Majority Decision": 3.67
+      "Unanimous Decision": 4.47,
+      "Split/Majority Decision": 3.46
     },
     "fighter_b": {
       "KO/TKO": 22.91,
       "Submission": 3.45,
-      "Unanimous Decision": 31.11,
-      "Split/Majority Decision": 6.06
+      "Unanimous Decision": 32.1,
+      "Split/Majority Decision": 6.2
     }
   },
   "fight_level": {
-    "ko_tko_pct": 41.11,
+    "ko_tko_pct": 41.13,
     "submission_pct": 8.5,
-    "decision_pct": 45.89,
-    "goes_the_distance_pct": 50.39,
+    "decision_pct": 46.23,
+    "goes_the_distance_pct": 50.37,
     "expected_fight_minutes": 18.53
   },
   "finish_round_distribution": {
@@ -63,12 +63,12 @@
       "round_2": 517,
       "round_3": 459,
       "round_4": 417,
-      "round_5": 434
+      "round_5": 436
     },
     "fighter_b": {
       "round_1": 569,
-      "round_2": 550,
-      "round_3": 584,
+      "round_2": 549,
+      "round_3": 585,
       "round_4": 497,
       "round_5": 436
     }
@@ -78,10 +78,10 @@
       "market_moneyline": -159,
       "market_decimal_odds": 1.629,
       "market_implied_prob_pct": 61.39,
-      "model_win_prob_pct": 45.04,
-      "edge_pct": -16.35,
+      "model_win_prob_pct": 44.77,
+      "edge_pct": -16.62,
       "consensus_edge_pct": -2.33,
-      "kelly_fraction_full": -0.4234,
+      "kelly_fraction_full": -0.4306,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -91,11 +91,11 @@
       "market_moneyline": 135,
       "market_decimal_odds": 2.35,
       "market_implied_prob_pct": 42.55,
-      "model_win_prob_pct": 54.96,
-      "edge_pct": 12.4,
+      "model_win_prob_pct": 55.23,
+      "edge_pct": 12.68,
       "consensus_edge_pct": -1.61,
-      "kelly_fraction_full": 0.2159,
-      "kelly_fraction_half": 0.108,
+      "kelly_fraction_full": 0.2208,
+      "kelly_fraction_half": 0.1104,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
