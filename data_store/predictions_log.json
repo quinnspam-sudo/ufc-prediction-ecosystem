@@ -4275,7 +4275,7 @@
       "b": "Ethyn Ewing",
       "p_a": 0.3888,
       "event": "UFC 335: Oliveira vs. Lopes",
-      "logged": "2026-12-07T08:22:47+00:00",
+      "logged": "2026-12-08T01:34:46+00:00",
       "resolved": false,
       "actual_a": null,
       "brier": null,
@@ -4291,7 +4291,7 @@
       "b": "Charles Johnson",
       "p_a": 0.5267,
       "event": "UFC 335: Oliveira vs. Lopes",
-      "logged": "2026-12-07T08:22:47+00:00",
+      "logged": "2026-12-08T01:34:47+00:00",
       "resolved": false,
       "actual_a": null,
       "brier": null,
@@ -4323,7 +4323,7 @@
       "b": "Diego Lopes",
       "p_a": 0.5545,
       "event": "UFC 335: Oliveira vs. Lopes",
-      "logged": "2026-12-07T08:22:48+00:00",
+      "logged": "2026-12-08T01:34:48+00:00",
       "resolved": false,
       "actual_a": null,
       "brier": null,
@@ -4380,6 +4380,22 @@
       "p_sub": 0.085,
       "p_dec": 0.4589,
       "p_distance": 0.5039
+    },
+    {
+      "label": "King Green vs Jared Gordon",
+      "a": "King Green",
+      "b": "Jared Gordon",
+      "p_a": 0.6101,
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "logged": "2026-12-08T01:34:48+00:00",
+      "resolved": false,
+      "actual_a": null,
+      "brier": null,
+      "resolved_at": null,
+      "p_ko": 0.176,
+      "p_sub": 0.1033,
+      "p_dec": 0.7044,
+      "p_distance": 0.7207
     }
   ]
 }

@@ -3090,6 +3090,31 @@
         "fighter_b": false
       },
       "report_file": "reports/chris-ewert-vs-damian-pinas.json"
+    },
+    "Angela Hill vs Shanelle Dyer": {
+      "win_probability": {
+        "fighter_a_pct": 16.32,
+        "fighter_b_pct": 83.68,
+        "draw_pct": 0.4
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/angela-hill-vs-shanelle-dyer.json"
+    },
+    "King Green vs Jared Gordon": {
+      "win_probability": {
+        "fighter_a_pct": 61.01,
+        "fighter_b_pct": 38.99,
+        "draw_pct": 1.63,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/king-green-vs-jared-gordon.json"
     }
   }
 }

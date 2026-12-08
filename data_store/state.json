@@ -1,66 +1,6 @@
 {
   "changelog": [
     {
-      "detail": "Stephen Thompson won at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Charles Radtke did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Luis Gurule won at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Bilal Hasan did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Kevin Holland did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Uro\u0161 Medi\u0107 did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Caio Borralho won at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Yousri Belgaroui did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Amanda Nunes did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Kayla Harrison won at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Josh Hokit did not win at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Ciryl Gane won at UFC 334: Gane vs. Hokit (2026-11-14)",
-      "ts": "2026-11-15T06:40:07+00:00",
-      "type": "fight_result"
-    },
-    {
       "detail": "Jake Matthews vs Tahir Abdullayev: consensus -170 / +140 (7 books)",
       "ts": "2026-11-15T06:40:07+00:00",
       "type": "odds_update"
@@ -2499,6 +2439,66 @@
       "detail": "Sean Brady vs Gabriel Bonfim: consensus +130 / -155 (3 books)",
       "ts": "2026-12-07T08:22:11+00:00",
       "type": "odds_update"
+    },
+    {
+      "detail": "Angela Hill vs Shanelle Dyer",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "King Green vs Jared Gordon",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Jacqueline Cavalcanti vs Michelle Montague: consensus +135 / -161 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Junior Tafa vs Quentin Pasley: consensus +284 / -360 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Chris Padilla vs Chase Hooper: consensus -185 / +153 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Chris Gutierrez vs Cody Haddon: consensus +269 / -332 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Angela Hill vs Shanelle Dyer: consensus +202 / -250 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "King Green vs Jared Gordon: consensus -245 / +200 (5 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Kyler Phillips vs Ethyn Ewing: consensus +220 / -274 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Brandon Moreno vs Charles Johnson: consensus -238 / +195 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Charles Oliveira vs Diego Lopes: consensus -150 / +124 (6 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Sean Brady vs Gabriel Bonfim: consensus +130 / -155 (4 books)",
+      "ts": "2026-12-08T01:33:34+00:00",
+      "type": "odds_update"
     }
   ],
   "fighters": {
@@ -3201,7 +3201,7 @@
       "withdrawn": false
     },
     "alex-pereira": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -4250,6 +4250,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 4226,
       "weight_class": "Middleweight",
+      "withdrawn": false
+    },
+    "angela-hill": {
+      "_updated": "2026-12-08T01:33:34+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Angela Hill",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Angela Hill",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Flyweight",
       "withdrawn": false
     },
     "anna-melisano": {
@@ -5407,7 +5458,7 @@
       "withdrawn": false
     },
     "brandon-moreno": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6116,7 +6167,7 @@
       "withdrawn": false
     },
     "charles-johnson": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6167,7 +6218,7 @@
       "withdrawn": false
     },
     "charles-oliveira": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6270,7 +6321,7 @@
     },
     "chase-hooper": {
       "_injury_from_news": true,
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6468,7 +6519,7 @@
       "withdrawn": false
     },
     "chris-ewert": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6519,7 +6570,7 @@
       "withdrawn": false
     },
     "chris-gutierrez": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6570,7 +6621,7 @@
       "withdrawn": false
     },
     "chris-padilla": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6869,7 +6920,7 @@
       "withdrawn": false
     },
     "cody-haddon": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -7172,7 +7223,7 @@
     },
     "damian-pinas": {
       "_injury_from_news": true,
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": true,
       "age": 30,
       "career_fights": 12,
@@ -7823,7 +7874,7 @@
       "withdrawn": false
     },
     "diego-lopes": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -8971,7 +9022,7 @@
       "withdrawn": false
     },
     "ethyn-ewing": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -11026,7 +11077,7 @@
       "withdrawn": false
     },
     "jacqueline-cavalcanti": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -11424,7 +11475,7 @@
       "withdrawn": false
     },
     "jared-gordon": {
-      "_updated": "2026-11-15T06:40:07+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -11470,7 +11521,7 @@
       "td_avg": 1.91,
       "td_def": 0.6,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Lightweight",
       "withdrawn": false
     },
@@ -13076,7 +13127,7 @@
       "withdrawn": false
     },
     "junior-tafa": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -13784,7 +13835,7 @@
     },
     "king-green": {
       "_injury_from_news": true,
-      "_updated": "2026-10-14T17:15:55+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -13829,7 +13880,7 @@
       "td_avg": 1.32,
       "td_def": 0.71,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 4226,
+      "venue_elevation_ft": 2001,
       "weight_class": "Lightweight",
       "withdrawn": false
     },
@@ -14034,7 +14085,7 @@
       "withdrawn": false
     },
     "kyler-phillips": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -16846,7 +16897,7 @@
       "withdrawn": false
     },
     "michelle-montague": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -18250,7 +18301,7 @@
       "withdrawn": false
     },
     "nilson-rojas": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -19054,7 +19105,7 @@
       "withdrawn": false
     },
     "quentin-pasley": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -20007,7 +20058,7 @@
       "withdrawn": false
     },
     "roque-concei-o": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -20505,7 +20556,7 @@
       "withdrawn": false
     },
     "sergei-pavlovich": {
-      "_updated": "2026-12-07T08:22:11+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -20657,7 +20708,7 @@
       "withdrawn": false
     },
     "shanelle-dyer": {
-      "_updated": "2026-08-01T01:01:23+00:00",
+      "_updated": "2026-12-08T01:33:34+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -20702,7 +20753,7 @@
       "td_avg": 0.7,
       "td_def": 1.0,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Flyweight",
       "withdrawn": false
     },
@@ -25394,7 +25445,7 @@
       "a_ml": 284,
       "b": "quentin-pasley",
       "b_ml": -360,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Junior Tafa vs Quentin Pasley",
       "rounds": 3,
@@ -25411,10 +25462,10 @@
     },
     {
       "a": "kyler-phillips",
-      "a_ml": 217,
+      "a_ml": 220,
       "b": "ethyn-ewing",
       "b_ml": -274,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Kyler Phillips vs Ethyn Ewing",
       "rounds": 3,
@@ -25422,7 +25473,7 @@
     },
     {
       "a": "brandon-moreno",
-      "a_ml": -236,
+      "a_ml": -238,
       "b": "charles-johnson",
       "b_ml": 195,
       "date": "2026-12-13",
@@ -25442,9 +25493,9 @@
     },
     {
       "a": "charles-oliveira",
-      "a_ml": -147,
+      "a_ml": -150,
       "b": "diego-lopes",
-      "b_ml": 123,
+      "b_ml": 124,
       "date": "2026-12-13",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Charles Oliveira vs Diego Lopes",
@@ -25473,9 +25524,9 @@
     },
     {
       "a": "jacqueline-cavalcanti",
-      "a_ml": 126,
+      "a_ml": 135,
       "b": "michelle-montague",
-      "b_ml": -150,
+      "b_ml": -161,
       "date": "2026-12-12",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Jacqueline Cavalcanti vs Michelle Montague",
@@ -25507,7 +25558,7 @@
       "a_ml": 269,
       "b": "cody-haddon",
       "b_ml": -332,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Chris Gutierrez vs Cody Haddon",
       "rounds": 3,
@@ -25515,10 +25566,10 @@
     },
     {
       "a": "chris-padilla",
-      "a_ml": -240,
+      "a_ml": -185,
       "b": "chase-hooper",
-      "b_ml": 197,
-      "date": "2026-12-12",
+      "b_ml": 153,
+      "date": "2026-12-13",
       "event": "UFC 335: Oliveira vs. Lopes",
       "label": "Chris Padilla vs Chase Hooper",
       "rounds": 3,
@@ -25543,13 +25594,35 @@
       "label": "Chris Ewert vs Damian Pinas",
       "rounds": 3,
       "weight_class": "Middleweight"
+    },
+    {
+      "a": "angela-hill",
+      "a_ml": 202,
+      "b": "shanelle-dyer",
+      "b_ml": -250,
+      "date": "2026-12-12",
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "label": "Angela Hill vs Shanelle Dyer",
+      "rounds": 3,
+      "weight_class": "Flyweight"
+    },
+    {
+      "a": "king-green",
+      "a_ml": -245,
+      "b": "jared-gordon",
+      "b_ml": 200,
+      "date": "2026-12-13",
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "label": "King Green vs Jared Gordon",
+      "rounds": 3,
+      "weight_class": "Lightweight"
     }
   ],
   "meta": {
     "calibration": {
       "shrink": 0.3
     },
-    "last_sync": "2026-12-07T08:22:48+00:00",
+    "last_sync": "2026-12-08T01:34:48+00:00",
     "news_last": {
       "aaron-pico": "2026-12-04T20:56:17.076231+00:00",
       "abdul-hussein": "2026-11-18T07:35:05.703451+00:00",
@@ -25586,6 +25659,7 @@
       "andre-fili": "2026-12-06T07:40:52.208445+00:00",
       "andre-petroski": "2026-11-22T19:44:55.646890+00:00",
       "andrey-pulyaev": "2026-11-28T20:11:19.354237+00:00",
+      "angela-hill": "2026-12-08T01:33:34.672113+00:00",
       "anna-melisano": "2026-11-19T07:31:19.877864+00:00",
       "anthony-hernandez": "2026-11-26T08:28:46.580395+00:00",
       "anthony-romero": "2026-11-28T20:11:19.354237+00:00",
@@ -25626,14 +25700,14 @@
       "charles-johnson": "2026-11-21T07:15:34.968906+00:00",
       "charles-oliveira": "2026-11-21T07:15:34.968906+00:00",
       "charles-radtke": "2026-12-03T07:33:25.425407+00:00",
-      "chase-hooper": "2026-11-12T07:17:36.604565+00:00",
+      "chase-hooper": "2026-12-08T01:33:34.672113+00:00",
       "chelsea-chandler": "2026-11-29T07:34:27.605665+00:00",
       "chidi-njokuani": "2026-11-21T19:20:55.423239+00:00",
       "chris-duncan": "2026-12-03T07:33:25.425407+00:00",
       "chris-ewert": "2026-12-05T20:35:00.180497+00:00",
       "chris-gutierrez": "2026-12-01T01:26:40.528396+00:00",
       "chris-padilla": "2026-12-01T01:26:40.528396+00:00",
-      "christian-leroy-duncan": "2026-11-12T07:17:36.604565+00:00",
+      "christian-leroy-duncan": "2026-12-08T01:33:34.672113+00:00",
       "ciryl-gane": "2026-12-03T07:33:25.425407+00:00",
       "cody-chovancek": "2026-11-29T07:34:27.605665+00:00",
       "cody-durden": "2026-12-03T07:33:25.425407+00:00",
@@ -25827,15 +25901,15 @@
       "mateus-soares": "2026-11-15T06:40:07.566620+00:00",
       "mateusz-gamrot": "2026-11-25T08:42:36.893674+00:00",
       "mateusz-r-becki": "2026-11-12T19:58:55.398480+00:00",
-      "matheus-camilo": "2026-11-11T19:39:19.214020+00:00",
+      "matheus-camilo": "2026-12-08T01:33:34.672113+00:00",
       "matt-adams": "2026-11-26T21:38:20.335319+00:00",
       "matthieu-letho-duclos": "2026-11-14T18:09:50.806064+00:00",
       "max-gimenis": "2026-11-12T19:58:55.398480+00:00",
       "mehemmedeli-osmanli": "2026-11-14T18:09:50.806064+00:00",
       "melissa-croden": "2026-12-02T02:44:54.891946+00:00",
-      "melissa-gatto": "2026-11-11T19:39:19.214020+00:00",
-      "melquizael-costa": "2026-11-11T19:39:19.214020+00:00",
-      "merab-dvalishvili": "2026-11-11T19:39:19.214020+00:00",
+      "melissa-gatto": "2026-12-08T01:33:34.672113+00:00",
+      "melquizael-costa": "2026-12-08T01:33:34.672113+00:00",
+      "merab-dvalishvili": "2026-12-08T01:33:34.672113+00:00",
       "michael-oliveira": "2026-11-14T22:29:23.138890+00:00",
       "michelle-montague": "2026-11-27T21:22:20.982032+00:00",
       "mick-parkin": "2026-12-02T02:44:54.891946+00:00",
@@ -25847,7 +25921,7 @@
       "mitch-ramirez": "2026-11-17T20:59:12.360559+00:00",
       "mitch-raposo": "2026-11-16T06:36:54.129586+00:00",
       "modestino-rodrigues": "2026-11-14T18:09:50.806064+00:00",
-      "movsar-evloev": "2026-11-11T19:39:19.214020+00:00",
+      "movsar-evloev": "2026-12-08T01:33:34.672113+00:00",
       "mridul-saikia": "2026-11-28T07:55:12.350410+00:00",
       "muhammad-said": "2026-11-18T20:37:05.945161+00:00",
       "murtazali-magomedov": "2026-11-15T06:40:07.566620+00:00",
@@ -25966,8 +26040,8 @@
       "zach-reese": "2026-12-05T07:54:38.034169+00:00"
     },
     "odds": {
-      "count": 10,
-      "last_call": "2026-12-07T08:22:11.337512+00:00",
+      "count": 11,
+      "last_call": "2026-12-08T01:33:34.670259+00:00",
       "month": "2026-12"
     },
     "source_health": {},
@@ -26007,6 +26081,7 @@
       "andre-fili": "2026-10-04T06:05:09.174692+00:00",
       "andre-petroski": "2026-10-10T05:57:37.138588+00:00",
       "andrey-pulyaev": "2026-10-02T05:43:56.198818+00:00",
+      "angela-hill": "2026-12-08T01:33:36.480322+00:00",
       "anna-melisano": "2026-07-20T03:00:53.884653+00:00",
       "anthony-hernandez": "2026-08-01T03:00:56.954564+00:00",
       "anthony-romero": "2026-10-02T12:41:58.337045+00:00",
@@ -26062,7 +26137,7 @@
       "cody-haddon": "2026-12-07T08:22:12.971977+00:00",
       "colby-thicknesse": "2026-10-04T12:26:36.096569+00:00",
       "court-mcgee": "2026-10-01T22:43:57.766362+00:00",
-      "cristian-p-rez": "2026-12-05T07:54:40.053660+00:00",
+      "cristian-p-rez": "2026-12-08T01:33:36.480322+00:00",
       "cristian-perez": "2026-08-02T03:00:48.387624+00:00",
       "dakota-hope": "2026-10-24T20:53:37.808566+00:00",
       "damian-pinas": "2026-10-02T12:41:58.337045+00:00",
@@ -26085,7 +26160,7 @@
       "dominick-reyes": "2026-10-04T12:26:36.096569+00:00",
       "donte-johnson": "2026-07-30T03:00:51.151273+00:00",
       "douglas-da-lapa": "2026-10-16T11:29:51.238874+00:00",
-      "douglas-rodrigues": "2026-12-05T07:54:40.053660+00:00",
+      "douglas-rodrigues": "2026-12-08T01:33:36.480322+00:00",
       "drew-dober": "2026-10-26T04:53:34.988609+00:00",
       "du-ko-todorovi": "2026-07-27T07:01:02.840969+00:00",
       "dustin-jacoby": "2026-07-20T07:00:58.503645+00:00",
@@ -26173,7 +26248,7 @@
       "jos-souza": "2026-12-05T20:35:01.983603+00:00",
       "jose-delano": "2026-10-17T15:39:31.080032+00:00",
       "jose-henrique": "2026-12-06T20:36:42.027994+00:00",
-      "jose-miguel-delgado": "2026-12-05T07:54:40.053660+00:00",
+      "jose-miguel-delgado": "2026-12-08T01:33:36.480322+00:00",
       "josh-hokit": "2026-10-26T04:53:34.988609+00:00",
       "josias-musasa": "2026-07-27T09:00:48.864437+00:00",
       "jovan-leka": "2026-07-27T05:00:50.055887+00:00",
@@ -26229,7 +26304,7 @@
       "magomed-tuchalov": "2026-07-26T11:00:48.450829+00:00",
       "magomed-zaynukov": "2026-07-20T09:00:53.524154+00:00",
       "mahamed-aly": "2026-08-02T03:56:07.528077+00:00",
-      "mairon-santos": "2026-12-05T07:54:40.053660+00:00",
+      "mairon-santos": "2026-12-08T01:33:36.480322+00:00",
       "malcolm-wellmaker": "2026-10-05T05:47:05.228416+00:00",
       "mandel-nallo": "2026-10-03T11:44:06.550332+00:00",
       "manoel-sousa": "2026-08-02T03:56:07.528077+00:00",
@@ -26367,7 +26442,7 @@
       "ty-miller": "2026-07-30T01:00:51.274192+00:00",
       "tyrell-fortune": "2026-07-20T11:00:58.429873+00:00",
       "uran-satybaldiev": "2026-07-20T11:00:58.429873+00:00",
-      "uro-medi": "2026-12-04T20:56:18.833425+00:00",
+      "uro-medi": "2026-12-08T01:33:36.480322+00:00",
       "valter-walker": "2026-07-20T11:00:58.429873+00:00",
       "vicente-luque": "2026-07-28T05:00:52.608943+00:00",
       "virna-jandiroba": "2026-10-17T20:39:40.726501+00:00",
