@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "John Yannis",
+    "fighter_b": "Malcolm Wellmaker",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.655,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 86.51,
+    "fighter_b_pct": 13.49,
+    "draw_pct": 1.75
+  },
+  "consensus_forecast": {
+    "applied": true,
+    "model_weight": 0.0,
+    "fighter_a_pct": 40.98,
+    "fighter_b_pct": 59.02,
+    "market_devig_a_pct": 40.98
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 7.8,
+      "Submission": 14.3,
+      "Unanimous Decision": 59.6,
+      "Split/Majority Decision": 3.3
+    },
+    "fighter_b": {
+      "KO/TKO": 9.05,
+      "Submission": 2.4,
+      "Unanimous Decision": 1.0,
+      "Split/Majority Decision": 0.8
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 16.85,
+    "submission_pct": 16.7,
+    "decision_pct": 64.7,
+    "goes_the_distance_pct": 66.45,
+    "expected_fight_minutes": 12.44
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 158,
+      "round_2": 151,
+      "round_3": 133
+    },
+    "fighter_b": {
+      "round_1": 80,
+      "round_2": 63,
+      "round_3": 86
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": 134,
+      "market_decimal_odds": 2.34,
+      "market_implied_prob_pct": 42.74,
+      "model_win_prob_pct": 86.51,
+      "edge_pct": 43.78,
+      "consensus_edge_pct": -1.75,
+      "kelly_fraction_full": 0.7645,
+      "kelly_fraction_half": 0.3822,
+      "model_sees_value": true,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -160,
+      "market_decimal_odds": 1.625,
+      "market_implied_prob_pct": 61.54,
+      "model_win_prob_pct": 13.49,
+      "edge_pct": -48.05,
+      "consensus_edge_pct": -2.52,
+      "kelly_fraction_full": -1.2494,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}

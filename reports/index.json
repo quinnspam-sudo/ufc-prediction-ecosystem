@@ -3115,6 +3115,18 @@
         "fighter_b": false
       },
       "report_file": "reports/king-green-vs-jared-gordon.json"
+    },
+    "John Yannis vs Malcolm Wellmaker": {
+      "win_probability": {
+        "fighter_a_pct": 86.51,
+        "fighter_b_pct": 13.49,
+        "draw_pct": 1.75
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/john-yannis-vs-malcolm-wellmaker.json"
     }
   }
 }
