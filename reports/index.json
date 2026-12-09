@@ -2207,10 +2207,10 @@
     },
     "Sean Brady vs Gabriel Bonfim": {
       "win_probability": {
-        "fighter_a_pct": 55.9,
-        "fighter_b_pct": 44.1,
-        "draw_pct": 1.86,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 54.31,
+        "fighter_b_pct": 45.69,
+        "draw_pct": 2.67,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,

@@ -5,7 +5,7 @@
     "scheduled_rounds": 5,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 3.606,
+    "avg_rounds_simulated": 3.61,
     "fighter_a_flags": {
       "active_injury": false,
       "missed_weight": false,
@@ -15,19 +15,19 @@
       "needs_real_stats": false
     },
     "fighter_b_flags": {
-      "active_injury": true,
-      "missed_weight": true,
-      "withdrawn": true,
-      "injury_note": "\"I couldn't walk\" - Sean Brady explains being forced out of Gabriel Bonfim fight at UFC Vegas 124 - Sportskeeda",
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
       "stats_approx": false,
       "needs_real_stats": false
     }
   },
   "win_probability": {
-    "fighter_a_pct": 55.9,
-    "fighter_b_pct": 44.1,
-    "draw_pct": 1.86,
-    "calibration_shrink_applied": 0.35
+    "fighter_a_pct": 54.31,
+    "fighter_b_pct": 45.69,
+    "draw_pct": 2.67,
+    "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
     "applied": true,
@@ -38,39 +38,39 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 11.95,
-      "Submission": 22.19,
-      "Unanimous Decision": 28.45,
-      "Split/Majority Decision": 3.02
+      "KO/TKO": 11.21,
+      "Submission": 20.85,
+      "Unanimous Decision": 27.05,
+      "Split/Majority Decision": 3.52
     },
     "fighter_b": {
-      "KO/TKO": 9.36,
-      "Submission": 20.36,
-      "Unanimous Decision": 1.53,
-      "Split/Majority Decision": 1.28
+      "KO/TKO": 10.28,
+      "Submission": 20.58,
+      "Unanimous Decision": 2.01,
+      "Split/Majority Decision": 1.83
     }
   },
   "fight_level": {
-    "ko_tko_pct": 21.31,
-    "submission_pct": 42.55,
-    "decision_pct": 34.28,
-    "goes_the_distance_pct": 36.14,
-    "expected_fight_minutes": 16.43
+    "ko_tko_pct": 21.49,
+    "submission_pct": 41.43,
+    "decision_pct": 34.41,
+    "goes_the_distance_pct": 37.08,
+    "expected_fight_minutes": 16.48
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 740,
-      "round_2": 782,
-      "round_3": 703,
-      "round_4": 652,
-      "round_5": 537
+      "round_1": 746,
+      "round_2": 731,
+      "round_3": 651,
+      "round_4": 588,
+      "round_5": 490
     },
     "fighter_b": {
-      "round_1": 706,
-      "round_2": 642,
-      "round_3": 646,
-      "round_4": 535,
-      "round_5": 443
+      "round_1": 738,
+      "round_2": 670,
+      "round_3": 662,
+      "round_4": 551,
+      "round_5": 465
     }
   },
   "value_betting": {
@@ -78,11 +78,11 @@
       "market_moneyline": 130,
       "market_decimal_odds": 2.3,
       "market_implied_prob_pct": 43.48,
-      "model_win_prob_pct": 55.9,
-      "edge_pct": 12.42,
+      "model_win_prob_pct": 54.31,
+      "edge_pct": 10.83,
       "consensus_edge_pct": -1.78,
-      "kelly_fraction_full": 0.2197,
-      "kelly_fraction_half": 0.1099,
+      "kelly_fraction_full": 0.1916,
+      "kelly_fraction_half": 0.0958,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
@@ -91,10 +91,10 @@
       "market_moneyline": -155,
       "market_decimal_odds": 1.645,
       "market_implied_prob_pct": 60.78,
-      "model_win_prob_pct": 44.1,
-      "edge_pct": -16.68,
+      "model_win_prob_pct": 45.69,
+      "edge_pct": -15.09,
       "consensus_edge_pct": -2.49,
-      "kelly_fraction_full": -0.4254,
+      "kelly_fraction_full": -0.3848,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
