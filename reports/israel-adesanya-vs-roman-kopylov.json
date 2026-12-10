@@ -5,12 +5,12 @@
     "scheduled_rounds": 5,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 3.953,
+    "avg_rounds_simulated": 3.96,
     "fighter_a_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": false,
       "withdrawn": false,
-      "injury_note": "",
+      "injury_note": "Israel Adesanya Reveals Comprising Injury Sustained During UFC Saudi Arabia Fight - Sports Illustrated",
       "stats_approx": false,
       "needs_real_stats": false
     },
@@ -24,9 +24,9 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 44.77,
-    "fighter_b_pct": 55.23,
-    "draw_pct": 4.14,
+    "fighter_a_pct": 44.42,
+    "fighter_b_pct": 55.58,
+    "draw_pct": 4.45,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
@@ -38,39 +38,39 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 18.22,
-      "Submission": 5.05,
-      "Unanimous Decision": 4.47,
-      "Split/Majority Decision": 3.46
+      "KO/TKO": 17.17,
+      "Submission": 5.16,
+      "Unanimous Decision": 4.64,
+      "Split/Majority Decision": 3.04
     },
     "fighter_b": {
-      "KO/TKO": 22.91,
-      "Submission": 3.45,
-      "Unanimous Decision": 32.1,
-      "Split/Majority Decision": 6.2
+      "KO/TKO": 23.13,
+      "Submission": 3.61,
+      "Unanimous Decision": 33.15,
+      "Split/Majority Decision": 5.65
     }
   },
   "fight_level": {
-    "ko_tko_pct": 41.13,
-    "submission_pct": 8.5,
-    "decision_pct": 46.23,
-    "goes_the_distance_pct": 50.37,
-    "expected_fight_minutes": 18.53
+    "ko_tko_pct": 40.3,
+    "submission_pct": 8.77,
+    "decision_pct": 46.48,
+    "goes_the_distance_pct": 50.93,
+    "expected_fight_minutes": 18.57
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 498,
-      "round_2": 517,
-      "round_3": 459,
-      "round_4": 417,
-      "round_5": 436
+      "round_1": 479,
+      "round_2": 505,
+      "round_3": 451,
+      "round_4": 397,
+      "round_5": 401
     },
     "fighter_b": {
-      "round_1": 569,
-      "round_2": 549,
-      "round_3": 585,
-      "round_4": 497,
-      "round_5": 436
+      "round_1": 582,
+      "round_2": 559,
+      "round_3": 580,
+      "round_4": 505,
+      "round_5": 448
     }
   },
   "value_betting": {
@@ -78,10 +78,10 @@
       "market_moneyline": -159,
       "market_decimal_odds": 1.629,
       "market_implied_prob_pct": 61.39,
-      "model_win_prob_pct": 44.77,
-      "edge_pct": -16.62,
+      "model_win_prob_pct": 44.42,
+      "edge_pct": -16.97,
       "consensus_edge_pct": -2.33,
-      "kelly_fraction_full": -0.4306,
+      "kelly_fraction_full": -0.4394,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -91,11 +91,11 @@
       "market_moneyline": 135,
       "market_decimal_odds": 2.35,
       "market_implied_prob_pct": 42.55,
-      "model_win_prob_pct": 55.23,
-      "edge_pct": 12.68,
+      "model_win_prob_pct": 55.58,
+      "edge_pct": 13.02,
       "consensus_edge_pct": -1.61,
-      "kelly_fraction_full": 0.2208,
-      "kelly_fraction_half": 0.1104,
+      "kelly_fraction_full": 0.2267,
+      "kelly_fraction_half": 0.1134,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
