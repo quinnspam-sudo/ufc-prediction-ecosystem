@@ -2079,10 +2079,10 @@
     },
     "Lucas Brennan vs Austin Bashi": {
       "win_probability": {
-        "fighter_a_pct": 24.74,
-        "fighter_b_pct": 75.26,
+        "fighter_a_pct": 39.24,
+        "fighter_b_pct": 60.76,
         "draw_pct": 0.0,
-        "calibration_shrink_applied": 0.7
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
