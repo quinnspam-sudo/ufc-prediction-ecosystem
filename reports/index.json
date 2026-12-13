@@ -117,10 +117,10 @@
     },
     "Chase Hooper vs Mitch Ramirez": {
       "win_probability": {
-        "fighter_a_pct": 79.03,
-        "fighter_b_pct": 20.97,
+        "fighter_a_pct": 62.44,
+        "fighter_b_pct": 37.56,
         "draw_pct": 0.0,
-        "calibration_shrink_applied": 0.7
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -813,10 +813,10 @@
     },
     "Elise Reed vs Shanelle Dyer": {
       "win_probability": {
-        "fighter_a_pct": 19.48,
-        "fighter_b_pct": 80.52,
-        "draw_pct": 0.03,
-        "calibration_shrink_applied": 0.7
+        "fighter_a_pct": 36.92,
+        "fighter_b_pct": 63.08,
+        "draw_pct": 0.02,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -1149,10 +1149,10 @@
     },
     "Andrey Pulyaev vs Damian Pinas": {
       "win_probability": {
-        "fighter_a_pct": 40.32,
-        "fighter_b_pct": 59.68,
-        "draw_pct": 3.53,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 40.94,
+        "fighter_b_pct": 59.06,
+        "draw_pct": 2.48,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -1201,10 +1201,10 @@
     },
     "King Green vs Esteban Ribovics": {
       "win_probability": {
-        "fighter_a_pct": 75.9,
-        "fighter_b_pct": 24.1,
-        "draw_pct": 0.28,
-        "calibration_shrink_applied": 0.7
+        "fighter_a_pct": 61.14,
+        "fighter_b_pct": 38.86,
+        "draw_pct": 0.26,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -1512,10 +1512,10 @@
     },
     "Otari Tanzilovi vs Malcolm Wellmaker": {
       "win_probability": {
-        "fighter_a_pct": 77.69,
-        "fighter_b_pct": 22.31,
+        "fighter_a_pct": 61.87,
+        "fighter_b_pct": 38.13,
         "draw_pct": 0.0,
-        "calibration_shrink_applied": 0.7
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -2917,10 +2917,10 @@
     },
     "Damian Pinas vs Baisangur Susurkaev": {
       "win_probability": {
-        "fighter_a_pct": 38.48,
-        "fighter_b_pct": 61.52,
-        "draw_pct": 1.21,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 40.35,
+        "fighter_b_pct": 59.65,
+        "draw_pct": 0.86,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -2930,9 +2930,9 @@
     },
     "Kyler Phillips vs Ethyn Ewing": {
       "win_probability": {
-        "fighter_a_pct": 38.88,
-        "fighter_b_pct": 61.12,
-        "draw_pct": 0.1,
+        "fighter_a_pct": 38.86,
+        "fighter_b_pct": 61.14,
+        "draw_pct": 0.02,
         "calibration_shrink_applied": 0.3
       },
       "value_flags": {
@@ -2943,9 +2943,9 @@
     },
     "Brandon Moreno vs Charles Johnson": {
       "win_probability": {
-        "fighter_a_pct": 52.67,
-        "fighter_b_pct": 47.33,
-        "draw_pct": 7.83,
+        "fighter_a_pct": 52.97,
+        "fighter_b_pct": 47.03,
+        "draw_pct": 6.8,
         "calibration_shrink_applied": 0.3
       },
       "value_flags": {
@@ -2956,10 +2956,10 @@
     },
     "Sergei Pavlovich vs Alex Pereira": {
       "win_probability": {
-        "fighter_a_pct": 43.78,
-        "fighter_b_pct": 56.22,
-        "draw_pct": 2.47,
-        "calibration_shrink_applied": 0.35
+        "fighter_a_pct": 44.29,
+        "fighter_b_pct": 55.72,
+        "draw_pct": 2.02,
+        "calibration_shrink_applied": 0.3
       },
       "value_flags": {
         "fighter_a": false,
@@ -3008,9 +3008,9 @@
     },
     "Jacqueline Cavalcanti vs Michelle Montague": {
       "win_probability": {
-        "fighter_a_pct": 49.73,
-        "fighter_b_pct": 50.27,
-        "draw_pct": 7.6
+        "fighter_a_pct": 49.54,
+        "fighter_b_pct": 50.46,
+        "draw_pct": 6.65
       },
       "value_flags": {
         "fighter_a": false,
@@ -3020,9 +3020,9 @@
     },
     "Roque Concei\u00e7\u00e3o vs Nilson Rojas": {
       "win_probability": {
-        "fighter_a_pct": 50.3,
-        "fighter_b_pct": 49.7,
-        "draw_pct": 7.05
+        "fighter_a_pct": 50.08,
+        "fighter_b_pct": 49.92,
+        "draw_pct": 6.45
       },
       "value_flags": {
         "fighter_a": false,
@@ -3044,9 +3044,9 @@
     },
     "Chris Gutierrez vs Cody Haddon": {
       "win_probability": {
-        "fighter_a_pct": 49.73,
-        "fighter_b_pct": 50.27,
-        "draw_pct": 7.6
+        "fighter_a_pct": 49.54,
+        "fighter_b_pct": 50.46,
+        "draw_pct": 6.65
       },
       "value_flags": {
         "fighter_a": false,
@@ -3056,9 +3056,9 @@
     },
     "Chris Padilla vs Chase Hooper": {
       "win_probability": {
-        "fighter_a_pct": 37.66,
-        "fighter_b_pct": 62.34,
-        "draw_pct": 6.0
+        "fighter_a_pct": 36.71,
+        "fighter_b_pct": 63.29,
+        "draw_pct": 5.35
       },
       "value_flags": {
         "fighter_a": false,
@@ -3081,9 +3081,9 @@
     },
     "Chris Ewert vs Damian Pinas": {
       "win_probability": {
-        "fighter_a_pct": 30.87,
-        "fighter_b_pct": 69.13,
-        "draw_pct": 3.8
+        "fighter_a_pct": 26.44,
+        "fighter_b_pct": 73.56,
+        "draw_pct": 2.6
       },
       "value_flags": {
         "fighter_a": false,
@@ -3093,9 +3093,9 @@
     },
     "Angela Hill vs Shanelle Dyer": {
       "win_probability": {
-        "fighter_a_pct": 16.32,
-        "fighter_b_pct": 83.68,
-        "draw_pct": 0.4
+        "fighter_a_pct": 15.83,
+        "fighter_b_pct": 84.17,
+        "draw_pct": 0.2
       },
       "value_flags": {
         "fighter_a": false,
@@ -3118,9 +3118,9 @@
     },
     "John Yannis vs Malcolm Wellmaker": {
       "win_probability": {
-        "fighter_a_pct": 86.51,
-        "fighter_b_pct": 13.49,
-        "draw_pct": 1.75
+        "fighter_a_pct": 87.01,
+        "fighter_b_pct": 12.99,
+        "draw_pct": 1.5
       },
       "value_flags": {
         "fighter_a": false,

@@ -24,35 +24,35 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 50.3,
-    "fighter_b_pct": 49.7,
-    "draw_pct": 7.05
+    "fighter_a_pct": 50.08,
+    "fighter_b_pct": 49.92,
+    "draw_pct": 6.45
   },
   "consensus_forecast": {
     "applied": false,
     "model_weight": 1.0,
-    "fighter_a_pct": 50.3,
-    "fighter_b_pct": 49.7,
+    "fighter_a_pct": 50.08,
+    "fighter_b_pct": 49.92,
     "market_devig_a_pct": null
   },
   "method_of_victory_matrix": {
     "fighter_a": {
       "KO/TKO": 4.25,
       "Submission": 11.95,
-      "Unanimous Decision": 23.35,
-      "Split/Majority Decision": 7.2
+      "Unanimous Decision": 22.7,
+      "Split/Majority Decision": 7.95
     },
     "fighter_b": {
       "KO/TKO": 4.2,
       "Submission": 11.6,
-      "Unanimous Decision": 22.35,
-      "Split/Majority Decision": 8.05
+      "Unanimous Decision": 21.7,
+      "Split/Majority Decision": 9.2
     }
   },
   "fight_level": {
     "ko_tko_pct": 8.45,
     "submission_pct": 23.55,
-    "decision_pct": 60.95,
+    "decision_pct": 61.55,
     "goes_the_distance_pct": 68.0,
     "expected_fight_minutes": 12.63
   },
@@ -73,10 +73,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 50.3,
-      "edge_pct": -2.09,
-      "consensus_edge_pct": -2.09,
-      "kelly_fraction_full": -0.0438,
+      "model_win_prob_pct": 50.08,
+      "edge_pct": -2.3,
+      "consensus_edge_pct": -2.3,
+      "kelly_fraction_full": -0.0483,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -86,10 +86,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 49.7,
-      "edge_pct": -2.68,
-      "consensus_edge_pct": -2.68,
-      "kelly_fraction_full": -0.0562,
+      "model_win_prob_pct": 49.92,
+      "edge_pct": -2.46,
+      "consensus_edge_pct": -2.46,
+      "kelly_fraction_full": -0.0517,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
