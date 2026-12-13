@@ -5,7 +5,7 @@
     "scheduled_rounds": 5,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 3.356,
+    "avg_rounds_simulated": 3.354,
     "fighter_a_flags": {
       "active_injury": false,
       "missed_weight": false,
@@ -24,9 +24,9 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 55.45,
-    "fighter_b_pct": 44.55,
-    "draw_pct": 2.29,
+    "fighter_a_pct": 55.71,
+    "fighter_b_pct": 44.29,
+    "draw_pct": 1.53,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
@@ -38,37 +38,37 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 9.38,
-      "Submission": 34.22,
-      "Unanimous Decision": 20.31,
-      "Split/Majority Decision": 2.68
+      "KO/TKO": 9.36,
+      "Submission": 34.23,
+      "Unanimous Decision": 21.49,
+      "Split/Majority Decision": 2.88
     },
     "fighter_b": {
-      "KO/TKO": 12.44,
-      "Submission": 15.62,
-      "Unanimous Decision": 1.81,
-      "Split/Majority Decision": 1.25
+      "KO/TKO": 12.46,
+      "Submission": 15.63,
+      "Unanimous Decision": 1.2,
+      "Split/Majority Decision": 1.22
     }
   },
   "fight_level": {
     "ko_tko_pct": 21.82,
-    "submission_pct": 49.84,
-    "decision_pct": 26.05,
-    "goes_the_distance_pct": 28.34,
-    "expected_fight_minutes": 14.99
+    "submission_pct": 49.86,
+    "decision_pct": 26.79,
+    "goes_the_distance_pct": 28.32,
+    "expected_fight_minutes": 14.98
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 1139,
-      "round_2": 1014,
-      "round_3": 878,
-      "round_4": 739,
-      "round_5": 590
+      "round_1": 1141,
+      "round_2": 1013,
+      "round_3": 877,
+      "round_4": 740,
+      "round_5": 588
     },
     "fighter_b": {
-      "round_1": 687,
-      "round_2": 638,
-      "round_3": 596,
+      "round_1": 688,
+      "round_2": 641,
+      "round_3": 595,
       "round_4": 498,
       "round_5": 387
     }
@@ -78,10 +78,10 @@
       "market_moneyline": -162,
       "market_decimal_odds": 1.617,
       "market_implied_prob_pct": 61.83,
-      "model_win_prob_pct": 55.45,
-      "edge_pct": -6.39,
+      "model_win_prob_pct": 55.71,
+      "edge_pct": -6.13,
       "consensus_edge_pct": -2.5,
-      "kelly_fraction_full": -0.1673,
+      "kelly_fraction_full": -0.1605,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -91,11 +91,11 @@
       "market_moneyline": 136,
       "market_decimal_odds": 2.36,
       "market_implied_prob_pct": 42.37,
-      "model_win_prob_pct": 44.55,
-      "edge_pct": 2.18,
+      "model_win_prob_pct": 44.29,
+      "edge_pct": 1.92,
       "consensus_edge_pct": -1.71,
-      "kelly_fraction_full": 0.0379,
-      "kelly_fraction_half": 0.0189,
+      "kelly_fraction_full": 0.0333,
+      "kelly_fraction_half": 0.0167,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false

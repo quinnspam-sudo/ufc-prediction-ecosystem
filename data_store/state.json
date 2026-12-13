@@ -1,26 +1,6 @@
 {
   "changelog": [
     {
-      "detail": "Amir Albazi vs Alessandro Costa: consensus -108 / -111 (6 books)",
-      "ts": "2026-11-19T20:42:13+00:00",
-      "type": "odds_update"
-    },
-    {
-      "detail": "Shamil Gaziev vs Tallison Teixeira: consensus -196 / +164 (6 books)",
-      "ts": "2026-11-19T20:42:13+00:00",
-      "type": "odds_update"
-    },
-    {
-      "detail": "Aleksandre Topuria vs Santiago Luna: consensus -285 / +225 (5 books)",
-      "ts": "2026-11-19T20:42:13+00:00",
-      "type": "odds_update"
-    },
-    {
-      "detail": "Jared Cannonier vs Ikram Aliskerov: consensus +238 / -294 (6 books)",
-      "ts": "2026-11-19T20:42:13+00:00",
-      "type": "odds_update"
-    },
-    {
       "detail": "Aljamain Sterling vs Kevin Vallejos: consensus +110 / -130 (6 books)",
       "ts": "2026-11-19T20:42:13+00:00",
       "type": "odds_update"
@@ -2498,6 +2478,26 @@
     {
       "detail": "Alex Pereira beat Sergei Pavlovich (Brier 0.1917)",
       "ts": "2026-12-13T04:33:10+00:00",
+      "type": "calibration_resolved"
+    },
+    {
+      "detail": "Charles Oliveira did not win at UFC 335: Oliveira vs. Lopes (2026-12-12)",
+      "ts": "2026-12-13T21:45:32+00:00",
+      "type": "fight_result"
+    },
+    {
+      "detail": "Diego Lopes won at UFC 335: Oliveira vs. Lopes (2026-12-12)",
+      "ts": "2026-12-13T21:45:32+00:00",
+      "type": "fight_result"
+    },
+    {
+      "detail": "Sean Brady vs Gabriel Bonfim: consensus +130 / -155 (4 books)",
+      "ts": "2026-12-13T21:45:32+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Diego Lopes beat Charles Oliveira (Brier 0.3075)",
+      "ts": "2026-12-13T21:46:41+00:00",
       "type": "calibration_resolved"
     }
   ],
@@ -6218,7 +6218,7 @@
       "withdrawn": false
     },
     "charles-oliveira": {
-      "_updated": "2026-12-13T04:32:52+00:00",
+      "_updated": "2026-12-13T21:45:32+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6236,7 +6236,7 @@
       "height_in": 70.0,
       "home_country": "USA",
       "injury_note": "",
-      "last_fight_date": "2025-06-01",
+      "last_fight_date": "2026-12-12",
       "missed_weight": false,
       "name": "Charles Oliveira",
       "needs_stats": false,
@@ -7874,7 +7874,7 @@
       "withdrawn": false
     },
     "diego-lopes": {
-      "_updated": "2026-12-13T04:32:52+00:00",
+      "_updated": "2026-12-13T21:45:32+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -7892,7 +7892,7 @@
       "height_in": 70.0,
       "home_country": "USA",
       "injury_note": "",
-      "last_fight_date": "2025-06-01",
+      "last_fight_date": "2026-12-12",
       "missed_weight": false,
       "name": "Diego Lopes",
       "needs_stats": false,
@@ -25686,7 +25686,7 @@
     "calibration": {
       "shrink": 0.3
     },
-    "last_sync": "2026-12-13T04:33:16+00:00",
+    "last_sync": "2026-12-13T21:46:41+00:00",
     "news_last": {
       "aaron-pico": "2026-12-04T20:56:17.076231+00:00",
       "abdul-hussein": "2026-11-18T07:35:05.703451+00:00",
@@ -25705,7 +25705,7 @@
       "alex-pereira": "2026-11-21T07:15:34.968906+00:00",
       "alexander-chavez": "2026-12-12T09:40:16.977212+00:00",
       "alexander-hernandez": "2026-11-28T07:55:12.350410+00:00",
-      "alexander-poppeck": "2026-11-16T06:36:54.129586+00:00",
+      "alexander-poppeck": "2026-12-13T21:45:32.925976+00:00",
       "alexander-volkanovski": "2026-12-05T07:54:38.034169+00:00",
       "alexander-volkov": "2026-12-05T20:35:00.180497+00:00",
       "alexia-thainara": "2026-11-18T20:37:05.945161+00:00",
@@ -25814,12 +25814,12 @@
       "elves-brener": "2026-11-24T09:59:10.930790+00:00",
       "eric-mcconico": "2026-11-28T20:11:19.354237+00:00",
       "eric-nolan": "2026-11-29T20:36:50.045598+00:00",
-      "erick-visconde": "2026-11-15T18:54:48.793731+00:00",
+      "erick-visconde": "2026-12-13T21:45:32.925976+00:00",
       "erin-blanchfield": "2026-11-29T20:36:50.045598+00:00",
       "ernesta-kareckaite": "2026-12-06T20:36:40.160563+00:00",
       "esteban-ribovics": "2026-11-22T06:56:16.174572+00:00",
       "ethyn-ewing": "2026-11-21T07:15:34.968906+00:00",
-      "evan-elder": "2026-11-15T18:54:48.793731+00:00",
+      "evan-elder": "2026-12-13T21:45:32.925976+00:00",
       "ezra-elliott": "2026-12-11T15:14:48.744968+00:00",
       "fabrizio-escarrega": "2026-11-25T08:42:36.893674+00:00",
       "farman-hasanov": "2026-11-23T07:45:47.748845+00:00",
@@ -25997,7 +25997,7 @@
       "navajo-stirling": "2026-11-16T22:10:29.206649+00:00",
       "nazim-sadykhov": "2026-12-04T20:56:17.076231+00:00",
       "neil-magny": "2026-11-29T07:34:27.605665+00:00",
-      "nell-ariano": "2026-11-15T18:54:48.793731+00:00",
+      "nell-ariano": "2026-12-13T21:45:32.925976+00:00",
       "nick-galanti": "2026-12-04T20:56:17.076231+00:00",
       "nick-klein": "2026-11-23T23:57:35.768766+00:00",
       "nicolle-caliari": "2026-11-22T06:56:16.174572+00:00",
@@ -26013,12 +26013,12 @@
       "ollie-schmid": "2026-12-13T04:32:52.701914+00:00",
       "opponent-tba": "2026-11-19T07:31:19.877864+00:00",
       "otari-tanzilovi": "2026-12-08T02:08:12.610865+00:00",
-      "ozzy-martin": "2026-11-15T18:54:48.793731+00:00",
+      "ozzy-martin": "2026-12-13T21:45:32.925976+00:00",
       "pavel-andrusca": "2026-12-12T09:40:16.977212+00:00",
       "payton-talbott": "2026-12-05T07:54:38.034169+00:00",
       "petr-yan": "2026-12-08T02:08:12.610865+00:00",
       "piera-rodriguez": "2026-11-23T23:57:35.768766+00:00",
-      "preston-lagrange": "2026-11-15T18:54:48.793731+00:00",
+      "preston-lagrange": "2026-12-13T21:45:32.925976+00:00",
       "priscila-cachoeira": "2026-12-13T04:32:52.701914+00:00",
       "quentin-pasley": "2026-11-21T19:20:55.423239+00:00",
       "quillan-salkilld": "2026-11-19T20:42:13.036358+00:00",
@@ -26071,7 +26071,7 @@
       "tallison-teixeira": "2026-11-20T20:26:44.570875+00:00",
       "taner-trembley": "2026-11-25T21:45:20.330513+00:00",
       "tanner-boser": "2026-12-05T20:35:00.180497+00:00",
-      "tatiana-suarez": "2026-11-15T18:54:48.793731+00:00",
+      "tatiana-suarez": "2026-12-13T21:45:32.925976+00:00",
       "tba": "2026-11-27T08:41:27.012300+00:00",
       "terrance-mckinney": "2026-12-04T20:56:17.076231+00:00",
       "theodor-berggren": "2026-11-24T22:30:12.942131+00:00",
@@ -26090,7 +26090,7 @@
       "usman": "2026-11-22T19:44:55.646890+00:00",
       "valter-walker": "2026-11-23T23:35:07.796242+00:00",
       "vicente-luque": "2026-11-29T07:34:27.605665+00:00",
-      "virna-jandiroba": "2026-11-15T18:54:48.793731+00:00",
+      "virna-jandiroba": "2026-12-13T21:45:32.925976+00:00",
       "vitor-petrino": "2026-11-27T21:22:20.982032+00:00",
       "vlasto-epo": "2026-11-18T07:35:05.703451+00:00",
       "waldo-cortes-acosta": "2026-11-20T20:26:44.570875+00:00",
@@ -26105,8 +26105,8 @@
       "zach-reese": "2026-12-05T07:54:38.034169+00:00"
     },
     "odds": {
-      "count": 18,
-      "last_call": "2026-12-13T04:32:52.700217+00:00",
+      "count": 19,
+      "last_call": "2026-12-13T21:45:32.924345+00:00",
       "month": "2026-12"
     },
     "source_health": {},
@@ -26151,7 +26151,7 @@
       "anthony-hernandez": "2026-08-01T03:00:56.954564+00:00",
       "anthony-romero": "2026-10-02T12:41:58.337045+00:00",
       "anthony-wint": "2026-08-14T13:46:36.646959+00:00",
-      "anvarbek-daniyalbekov": "2026-12-10T03:11:24.053790+00:00",
+      "anvarbek-daniyalbekov": "2026-12-13T21:45:35.046817+00:00",
       "arnold-allen": "2026-10-04T06:05:09.174692+00:00",
       "asaf-chopurov": "2026-10-25T11:37:55.765114+00:00",
       "asu-almabayev": "2026-10-31T05:50:16.797000+00:00",
@@ -26192,8 +26192,8 @@
       "chidi-njokuani": "2026-07-27T22:16:59.977367+00:00",
       "chris-duncan": "2026-10-24T11:07:35.271814+00:00",
       "chris-ewert": "2026-12-11T15:14:51.153211+00:00",
-      "chris-gutierrez": "2026-12-10T03:11:24.053790+00:00",
-      "chris-padilla": "2026-12-10T03:11:24.053790+00:00",
+      "chris-gutierrez": "2026-12-13T21:45:35.046817+00:00",
+      "chris-padilla": "2026-12-13T21:45:35.046817+00:00",
       "christian-leroy-duncan": "2026-07-15T23:01:08.574882+00:00",
       "ciryl-gane": "2026-10-25T20:54:49.742920+00:00",
       "cody-chovancek": "2026-10-02T12:41:58.337045+00:00",
@@ -26401,7 +26401,7 @@
       "michelle-montague": "2026-12-13T04:32:54.482912+00:00",
       "mick-parkin": "2026-10-03T16:25:46.175405+00:00",
       "mickey-gall": "2026-10-24T20:53:37.808566+00:00",
-      "mike-davis": "2026-12-09T11:32:19.745864+00:00",
+      "mike-davis": "2026-12-13T21:45:35.046817+00:00",
       "mike-malott": "2026-10-03T16:25:46.175405+00:00",
       "miles-johns": "2026-08-02T05:00:46.612283+00:00",
       "milos-janicic": "2026-08-02T13:00:46.955267+00:00",
@@ -26426,7 +26426,7 @@
       "nikita-krylov": "2026-10-05T14:47:39.411683+00:00",
       "niko-price": "2026-10-05T14:47:39.411683+00:00",
       "nikolas-motta": "2026-11-14T06:31:20.890747+00:00",
-      "nilson-rojas": "2026-12-09T11:32:19.745864+00:00",
+      "nilson-rojas": "2026-12-13T21:45:35.046817+00:00",
       "nina-milo-evi": "2026-08-02T13:00:46.955267+00:00",
       "noah-gugnon": "2026-08-02T13:00:46.955267+00:00",
       "nurullo-aliev": "2026-07-20T05:00:53.211847+00:00",
@@ -26461,7 +26461,7 @@
       "roman-dolidze": "2026-08-01T03:53:28.493679+00:00",
       "roman-kopylov": "2026-10-06T00:06:18.977132+00:00",
       "roman-puga": "2026-08-19T13:12:01.856497+00:00",
-      "roque-concei-o": "2026-12-09T11:32:19.745864+00:00",
+      "roque-concei-o": "2026-12-13T21:45:35.046817+00:00",
       "ryuho-miyaguchi": "2026-10-06T18:25:31.579625+00:00",
       "salhahuddin-everett": "2026-10-09T06:14:28.967310+00:00",
       "sam-patterson": "2026-07-20T09:00:53.524154+00:00",
