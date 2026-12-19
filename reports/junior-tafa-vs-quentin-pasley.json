@@ -5,12 +5,12 @@
     "scheduled_rounds": 3,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 2.539,
+    "avg_rounds_simulated": 2.546,
     "fighter_a_flags": {
       "active_injury": false,
-      "missed_weight": false,
+      "missed_weight": true,
       "withdrawn": false,
-      "injury_note": "",
+      "injury_note": "Junior Tafa explains 15.5lb weight miss after KO of prospect compared to Jon Jones at UFC 335 - Bloody Elbow",
       "stats_approx": false,
       "needs_real_stats": false
     },
@@ -24,8 +24,8 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 40.26,
-    "fighter_b_pct": 59.74,
+    "fighter_a_pct": 40.08,
+    "fighter_b_pct": 59.92,
     "draw_pct": 0.0,
     "calibration_shrink_applied": 0.3
   },
@@ -38,35 +38,35 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 15.84,
-      "Submission": 1.69,
+      "KO/TKO": 15.28,
+      "Submission": 1.66,
       "Unanimous Decision": 0.0,
       "Split/Majority Decision": 0.0
     },
     "fighter_b": {
-      "KO/TKO": 21.54,
-      "Submission": 3.78,
-      "Unanimous Decision": 57.15,
+      "KO/TKO": 21.92,
+      "Submission": 3.76,
+      "Unanimous Decision": 57.38,
       "Split/Majority Decision": 0.0
     }
   },
   "fight_level": {
-    "ko_tko_pct": 37.38,
-    "submission_pct": 5.47,
-    "decision_pct": 57.15,
-    "goes_the_distance_pct": 57.15,
-    "expected_fight_minutes": 11.62
+    "ko_tko_pct": 37.2,
+    "submission_pct": 5.42,
+    "decision_pct": 57.38,
+    "goes_the_distance_pct": 57.38,
+    "expected_fight_minutes": 11.67
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 619,
-      "round_2": 599,
-      "round_3": 535
+      "round_1": 604,
+      "round_2": 580,
+      "round_3": 510
     },
     "fighter_b": {
-      "round_1": 955,
-      "round_2": 864,
-      "round_3": 713
+      "round_1": 934,
+      "round_2": 880,
+      "round_3": 754
     }
   },
   "value_betting": {
@@ -74,11 +74,11 @@
       "market_moneyline": 277,
       "market_decimal_odds": 3.77,
       "market_implied_prob_pct": 26.53,
-      "model_win_prob_pct": 40.26,
-      "edge_pct": 13.73,
+      "model_win_prob_pct": 40.08,
+      "edge_pct": 13.56,
       "consensus_edge_pct": -1.06,
-      "kelly_fraction_full": 0.1869,
-      "kelly_fraction_half": 0.0935,
+      "kelly_fraction_full": 0.1845,
+      "kelly_fraction_half": 0.0923,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
@@ -87,10 +87,10 @@
       "market_moneyline": -347,
       "market_decimal_odds": 1.288,
       "market_implied_prob_pct": 77.63,
-      "model_win_prob_pct": 59.74,
-      "edge_pct": -17.89,
+      "model_win_prob_pct": 59.92,
+      "edge_pct": -17.71,
       "consensus_edge_pct": -3.1,
-      "kelly_fraction_full": -0.7996,
+      "kelly_fraction_full": -0.7917,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
