@@ -5,12 +5,12 @@
     "scheduled_rounds": 5,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 3.645,
+    "avg_rounds_simulated": 3.657,
     "fighter_a_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": false,
-      "withdrawn": false,
-      "injury_note": "",
+      "withdrawn": true,
+      "injury_note": "Arman Tsarukyan thought UFC was \u2018going to cut me\u2019 after pulling out of Islam Makhachev title fight - MMA Fighting",
       "stats_approx": false,
       "needs_real_stats": false
     },
@@ -24,53 +24,53 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 58.22,
-    "fighter_b_pct": 41.78,
-    "draw_pct": 0.88,
+    "fighter_a_pct": 57.78,
+    "fighter_b_pct": 42.22,
+    "draw_pct": 1.37,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
     "applied": false,
     "model_weight": 1.0,
-    "fighter_a_pct": 77.41,
-    "fighter_b_pct": 22.59,
+    "fighter_a_pct": 75.93,
+    "fighter_b_pct": 24.07,
     "market_devig_a_pct": null
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 11.31,
-      "Submission": 28.23,
-      "Unanimous Decision": 35.7,
-      "Split/Majority Decision": 1.49
+      "KO/TKO": 10.87,
+      "Submission": 27.9,
+      "Unanimous Decision": 33.84,
+      "Split/Majority Decision": 2.28
     },
     "fighter_b": {
-      "KO/TKO": 13.96,
-      "Submission": 7.69,
-      "Unanimous Decision": 0.31,
-      "Split/Majority Decision": 0.43
+      "KO/TKO": 14.3,
+      "Submission": 7.66,
+      "Unanimous Decision": 1.01,
+      "Split/Majority Decision": 0.77
     }
   },
   "fight_level": {
-    "ko_tko_pct": 25.27,
-    "submission_pct": 35.92,
-    "decision_pct": 37.93,
-    "goes_the_distance_pct": 38.81,
-    "expected_fight_minutes": 16.69
+    "ko_tko_pct": 25.17,
+    "submission_pct": 35.56,
+    "decision_pct": 37.9,
+    "goes_the_distance_pct": 39.27,
+    "expected_fight_minutes": 16.77
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 944,
-      "round_2": 901,
-      "round_3": 813,
-      "round_4": 718,
-      "round_5": 578
+      "round_1": 919,
+      "round_2": 895,
+      "round_3": 785,
+      "round_4": 710,
+      "round_5": 568
     },
     "fighter_b": {
-      "round_1": 510,
-      "round_2": 464,
-      "round_3": 451,
-      "round_4": 395,
-      "round_5": 345
+      "round_1": 514,
+      "round_2": 462,
+      "round_3": 473,
+      "round_4": 404,
+      "round_5": 343
     }
   },
   "value_betting": {
@@ -78,11 +78,11 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 58.22,
-      "edge_pct": 5.84,
-      "consensus_edge_pct": 25.03,
-      "kelly_fraction_full": 0.1227,
-      "kelly_fraction_half": 0.0613,
+      "model_win_prob_pct": 57.78,
+      "edge_pct": 5.4,
+      "consensus_edge_pct": 23.55,
+      "kelly_fraction_full": 0.1134,
+      "kelly_fraction_half": 0.0567,
       "model_sees_value": true,
       "consensus_agrees": true,
       "value_bet": false
@@ -91,10 +91,10 @@
       "market_moneyline": -110,
       "market_decimal_odds": 1.909,
       "market_implied_prob_pct": 52.38,
-      "model_win_prob_pct": 41.78,
-      "edge_pct": -10.6,
-      "consensus_edge_pct": -29.79,
-      "kelly_fraction_full": -0.2227,
+      "model_win_prob_pct": 42.22,
+      "edge_pct": -10.16,
+      "consensus_edge_pct": -28.31,
+      "kelly_fraction_full": -0.2134,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
