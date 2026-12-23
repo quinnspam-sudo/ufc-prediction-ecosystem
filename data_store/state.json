@@ -1,21 +1,6 @@
 {
   "changelog": [
     {
-      "detail": "Sergei Pavlovich vs Alex Pereira",
-      "ts": "2026-11-21T07:15:34+00:00",
-      "type": "matchup_discovered"
-    },
-    {
-      "detail": "Charles Oliveira vs Diego Lopes",
-      "ts": "2026-11-21T07:15:34+00:00",
-      "type": "matchup_discovered"
-    },
-    {
-      "detail": "Shoaib Yousaf vs John Mitchell: consensus +120 / -142 (7 books)",
-      "ts": "2026-11-21T07:15:34+00:00",
-      "type": "odds_update"
-    },
-    {
       "detail": "Diyar Nurgozhay vs Alik Lorenz: consensus -258 / +210 (7 books)",
       "ts": "2026-11-21T07:15:34+00:00",
       "type": "odds_update"
@@ -2499,6 +2484,21 @@
       "detail": "Sean Brady vs Gabriel Bonfim: consensus +124 / -152 (6 books)",
       "ts": "2026-12-23T13:55:48+00:00",
       "type": "odds_update"
+    },
+    {
+      "detail": "Sean Brady vs Gabriel Bonfim: consensus +124 / -152 (6 books)",
+      "ts": "2026-12-23T23:03:37+00:00",
+      "type": "odds_update"
+    },
+    {
+      "detail": "Jacqueline Cavalcanti: Jacqueline Cavalcanti avoids injury in UFC 335 loss, blasts Kayla Harrison, Michelle Montague for \u2018absolutely ridiculous",
+      "ts": "2026-12-23T23:03:40+00:00",
+      "type": "health_injury"
+    },
+    {
+      "detail": "Michelle Montague: Joe Rogan and Daniel Cormier disgusted by Michelle Montague's win by horror injury at UFC 335 - Bloody Elbow",
+      "ts": "2026-12-23T23:03:40+00:00",
+      "type": "health_injury"
     }
   ],
   "fighters": {
@@ -11078,8 +11078,9 @@
       "withdrawn": false
     },
     "jacqueline-cavalcanti": {
-      "_updated": "2026-12-13T04:32:52+00:00",
-      "active_injury": false,
+      "_injury_from_news": true,
+      "_updated": "2026-12-23T23:03:40+00:00",
+      "active_injury": true,
       "age": 30,
       "career_fights": 12,
       "career_knockdowns_suffered": 2,
@@ -11095,7 +11096,7 @@
       "fight_location_country": "USA",
       "height_in": 70.0,
       "home_country": "USA",
-      "injury_note": "",
+      "injury_note": "Jacqueline Cavalcanti avoids injury in UFC 335 loss, blasts Kayla Harrison, Michelle Montague for \u2018absolutely ridiculous\u2019 post-fight mocking - MMA Fighting",
       "last_fight_date": "2026-12-12",
       "missed_weight": false,
       "name": "Jacqueline Cavalcanti",
@@ -16950,8 +16951,9 @@
       "withdrawn": false
     },
     "michelle-montague": {
-      "_updated": "2026-12-13T04:32:52+00:00",
-      "active_injury": false,
+      "_injury_from_news": true,
+      "_updated": "2026-12-23T23:03:40+00:00",
+      "active_injury": true,
       "age": 30,
       "career_fights": 12,
       "career_knockdowns_suffered": 2,
@@ -16967,7 +16969,7 @@
       "fight_location_country": "USA",
       "height_in": 70.0,
       "home_country": "USA",
-      "injury_note": "",
+      "injury_note": "Joe Rogan and Daniel Cormier disgusted by Michelle Montague's win by horror injury at UFC 335 - Bloody Elbow",
       "last_fight_date": "2026-12-12",
       "missed_weight": false,
       "name": "Michelle Montague",
@@ -25688,7 +25690,7 @@
     "calibration": {
       "shrink": 0.3
     },
-    "last_sync": "2026-12-23T13:56:05+00:00",
+    "last_sync": "2026-12-23T23:04:29+00:00",
     "news_last": {
       "aaron-pico": "2026-12-04T20:56:17.076231+00:00",
       "abdul-hussein": "2026-12-16T21:08:15.822089+00:00",
@@ -25706,7 +25708,7 @@
       "alessandro-costa": "2026-12-18T05:30:20.707030+00:00",
       "alex-pereira": "2026-12-18T22:04:18.922978+00:00",
       "alexander-chavez": "2026-12-12T09:40:16.977212+00:00",
-      "alexander-hernandez": "2026-11-28T07:55:12.350410+00:00",
+      "alexander-hernandez": "2026-12-23T23:03:37.851438+00:00",
       "alexander-poppeck": "2026-12-13T21:45:32.925976+00:00",
       "alexander-volkanovski": "2026-12-05T07:54:38.034169+00:00",
       "alexander-volkov": "2026-12-05T20:35:00.180497+00:00",
@@ -25861,7 +25863,7 @@
       "jackson-mcvey": "2026-12-23T13:55:48.155741+00:00",
       "jacob-malkoun": "2026-12-01T02:18:19.149831+00:00",
       "jacobe-smith": "2026-11-30T08:32:12.824274+00:00",
-      "jacqueline-cavalcanti": "2026-11-27T21:22:20.982032+00:00",
+      "jacqueline-cavalcanti": "2026-12-23T23:03:37.851438+00:00",
       "jafel-filho": "2026-12-10T22:54:14.048669+00:00",
       "jai-herbert": "2026-12-06T20:36:40.160563+00:00",
       "jake-matthews": "2026-12-18T12:53:22.094764+00:00",
@@ -25896,8 +25898,8 @@
       "jose-henrique": "2026-12-10T03:11:22.421524+00:00",
       "jose-miguel-delgado": "2026-12-15T13:59:53.108696+00:00",
       "josh-hokit": "2026-12-04T07:58:52.745504+00:00",
-      "josias-musasa": "2026-11-27T21:22:20.982032+00:00",
-      "jovan-leka": "2026-11-27T21:22:20.982032+00:00",
+      "josias-musasa": "2026-12-23T23:03:37.851438+00:00",
+      "jovan-leka": "2026-12-23T23:03:37.851438+00:00",
       "juan-diaz": "2026-12-04T07:58:52.745504+00:00",
       "julian-erosa": "2026-12-20T21:40:23.247955+00:00",
       "juliana-miller": "2026-11-28T20:11:19.354237+00:00",
@@ -25978,7 +25980,7 @@
       "melquizael-costa": "2026-12-08T01:33:34.672113+00:00",
       "merab-dvalishvili": "2026-12-08T01:33:34.672113+00:00",
       "michael-oliveira": "2026-12-12T09:40:16.977212+00:00",
-      "michelle-montague": "2026-11-27T21:22:20.982032+00:00",
+      "michelle-montague": "2026-12-23T23:03:37.851438+00:00",
       "mick-parkin": "2026-12-02T02:44:54.891946+00:00",
       "mickey-gall": "2026-12-04T07:58:52.745504+00:00",
       "mike-davis": "2026-12-17T13:14:53.134201+00:00",
@@ -26006,7 +26008,7 @@
       "nikita-krylov": "2026-12-08T02:08:12.610865+00:00",
       "niko-price": "2026-12-08T02:08:12.610865+00:00",
       "nikolas-motta": "2026-12-12T09:40:16.977212+00:00",
-      "nilson-rojas": "2026-11-27T21:22:20.982032+00:00",
+      "nilson-rojas": "2026-12-23T23:03:37.851438+00:00",
       "nina-milo-evi": "2026-12-17T13:14:53.134201+00:00",
       "noah-gugnon": "2026-12-17T22:09:59.496466+00:00",
       "nurullo-aliev": "2026-12-17T22:09:59.496466+00:00",
@@ -26054,7 +26056,7 @@
       "sergei-pavlovich": "2026-12-19T12:19:30.019226+00:00",
       "serghei-spivac": "2026-12-23T06:08:01.827550+00:00",
       "shamil-gaziev": "2026-12-23T13:55:48.155741+00:00",
-      "shanelle-dyer": "2026-11-27T21:22:20.982032+00:00",
+      "shanelle-dyer": "2026-12-23T23:03:37.851438+00:00",
       "shara-magomedov": "2026-12-12T09:40:16.977212+00:00",
       "shoaib-yousaf": "2026-12-18T05:30:20.707030+00:00",
       "smilla-sundell": "2026-12-15T09:44:33.656719+00:00",
@@ -26093,7 +26095,7 @@
       "valter-walker": "2026-12-20T21:40:23.247955+00:00",
       "vicente-luque": "2026-11-29T07:34:27.605665+00:00",
       "virna-jandiroba": "2026-12-13T21:45:32.925976+00:00",
-      "vitor-petrino": "2026-11-27T21:22:20.982032+00:00",
+      "vitor-petrino": "2026-12-23T23:03:37.851438+00:00",
       "vlasto-epo": "2026-12-17T05:59:02.197326+00:00",
       "waldo-cortes-acosta": "2026-12-18T22:04:18.922978+00:00",
       "wang-cong": "2026-12-08T18:37:15.940837+00:00",
@@ -26107,8 +26109,8 @@
       "zach-reese": "2026-12-05T07:54:38.034169+00:00"
     },
     "odds": {
-      "count": 43,
-      "last_call": "2026-12-23T13:55:48.154656+00:00",
+      "count": 44,
+      "last_call": "2026-12-23T23:03:37.849467+00:00",
       "month": "2026-12"
     },
     "source_health": {},
@@ -26148,7 +26150,7 @@
       "andre-fili": "2026-10-04T06:05:09.174692+00:00",
       "andre-petroski": "2026-10-10T05:57:37.138588+00:00",
       "andrey-pulyaev": "2026-10-02T05:43:56.198818+00:00",
-      "angela-hill": "2026-12-22T00:42:03.890148+00:00",
+      "angela-hill": "2026-12-23T23:03:40.062324+00:00",
       "anna-melisano": "2026-07-20T03:00:53.884653+00:00",
       "anthony-hernandez": "2026-08-01T03:00:56.954564+00:00",
       "anthony-romero": "2026-10-02T12:41:58.337045+00:00",
@@ -26201,10 +26203,10 @@
       "cody-chovancek": "2026-10-02T12:41:58.337045+00:00",
       "cody-durden": "2026-10-24T04:42:05.061519+00:00",
       "cody-gibson": "2026-07-20T23:00:51.192247+00:00",
-      "cody-haddon": "2026-12-22T00:42:03.890148+00:00",
+      "cody-haddon": "2026-12-23T23:03:40.062324+00:00",
       "colby-thicknesse": "2026-10-04T12:26:36.096569+00:00",
       "court-mcgee": "2026-10-01T22:43:57.766362+00:00",
-      "cristian-p-rez": "2026-12-22T00:42:03.890148+00:00",
+      "cristian-p-rez": "2026-12-23T23:03:40.062324+00:00",
       "cristian-perez": "2026-08-02T03:00:48.387624+00:00",
       "dakota-hope": "2026-10-24T20:53:37.808566+00:00",
       "damian-pinas": "2026-10-02T12:41:58.337045+00:00",
@@ -26315,7 +26317,7 @@
       "jos-montanha": "2026-12-22T23:12:25.670668+00:00",
       "jos-souza": "2026-12-23T06:08:03.457961+00:00",
       "jose-delano": "2026-10-17T15:39:31.080032+00:00",
-      "jose-henrique": "2026-12-21T20:54:42.686882+00:00",
+      "jose-henrique": "2026-12-23T23:03:40.062324+00:00",
       "jose-miguel-delgado": "2026-12-22T00:42:03.890148+00:00",
       "josh-hokit": "2026-10-26T04:53:34.988609+00:00",
       "josias-musasa": "2026-07-27T09:00:48.864437+00:00",
@@ -26456,7 +26458,7 @@
       "richie-miranda": "2026-08-10T13:00:49.230358+00:00",
       "rizvan-kuniev": "2026-07-20T09:00:53.524154+00:00",
       "rj-harris": "2026-07-20T11:24:36.395771+00:00",
-      "robert-bryczek": "2026-12-21T20:54:42.686882+00:00",
+      "robert-bryczek": "2026-12-23T23:03:40.062324+00:00",
       "robert-valentin": "2026-07-27T11:00:55.584805+00:00",
       "roberto-soldi": "2026-10-08T13:36:13.189651+00:00",
       "rodrigo-sezinando": "2026-10-10T21:48:24.717239+00:00",
@@ -26496,7 +26498,7 @@
       "taner-trembley": "2026-08-19T13:12:01.856497+00:00",
       "tanner-boser": "2026-10-06T00:06:18.977132+00:00",
       "tatiana-suarez": "2026-10-17T20:39:40.726501+00:00",
-      "tba": "2026-12-21T20:54:42.686882+00:00",
+      "tba": "2026-12-23T23:03:40.062324+00:00",
       "terrance-mckinney": "2026-10-24T20:53:37.808566+00:00",
       "theodor-berggren": "2026-10-10T21:48:24.717239+00:00",
       "thomas-petersen": "2026-07-20T11:00:58.429873+00:00",
