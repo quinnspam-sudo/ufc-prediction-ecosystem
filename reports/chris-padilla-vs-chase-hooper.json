@@ -5,12 +5,12 @@
     "scheduled_rounds": 3,
     "is_title_fight": false,
     "iterations": 2000,
-    "avg_rounds_simulated": 2.557,
+    "avg_rounds_simulated": 2.558,
     "fighter_a_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": false,
       "withdrawn": false,
-      "injury_note": "",
+      "injury_note": "Dana White dismisses claims Chris Padilla exaggerated testicular injury - Boxing Social",
       "stats_approx": true,
       "needs_real_stats": true
     },
@@ -24,9 +24,9 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 36.71,
-    "fighter_b_pct": 63.29,
-    "draw_pct": 5.35
+    "fighter_a_pct": 36.35,
+    "fighter_b_pct": 63.65,
+    "draw_pct": 5.65
   },
   "consensus_forecast": {
     "applied": true,
@@ -37,35 +37,35 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 8.7,
-      "Submission": 8.15,
-      "Unanimous Decision": 11.6,
-      "Split/Majority Decision": 6.3
+      "KO/TKO": 8.45,
+      "Submission": 8.35,
+      "Unanimous Decision": 11.65,
+      "Split/Majority Decision": 5.85
     },
     "fighter_b": {
-      "KO/TKO": 7.55,
-      "Submission": 17.05,
-      "Unanimous Decision": 27.6,
-      "Split/Majority Decision": 7.7
+      "KO/TKO": 7.75,
+      "Submission": 16.85,
+      "Unanimous Decision": 28.55,
+      "Split/Majority Decision": 6.9
     }
   },
   "fight_level": {
-    "ko_tko_pct": 16.25,
+    "ko_tko_pct": 16.2,
     "submission_pct": 25.2,
-    "decision_pct": 53.2,
-    "goes_the_distance_pct": 58.55,
-    "expected_fight_minutes": 11.75
+    "decision_pct": 52.95,
+    "goes_the_distance_pct": 58.6,
+    "expected_fight_minutes": 11.76
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 118,
-      "round_2": 118,
-      "round_3": 101
+      "round_1": 121,
+      "round_2": 112,
+      "round_3": 103
     },
     "fighter_b": {
-      "round_1": 189,
+      "round_1": 187,
       "round_2": 155,
-      "round_3": 148
+      "round_3": 150
     }
   },
   "value_betting": {
@@ -73,10 +73,10 @@
       "market_moneyline": -180,
       "market_decimal_odds": 1.556,
       "market_implied_prob_pct": 64.29,
-      "model_win_prob_pct": 36.71,
-      "edge_pct": -27.57,
+      "model_win_prob_pct": 36.35,
+      "edge_pct": -27.93,
       "consensus_edge_pct": -2.55,
-      "kelly_fraction_full": -0.772,
+      "kelly_fraction_full": -0.7821,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -86,11 +86,11 @@
       "market_moneyline": 151,
       "market_decimal_odds": 2.51,
       "market_implied_prob_pct": 39.84,
-      "model_win_prob_pct": 63.29,
-      "edge_pct": 23.45,
+      "model_win_prob_pct": 63.65,
+      "edge_pct": 23.81,
       "consensus_edge_pct": -1.58,
-      "kelly_fraction_full": 0.3897,
-      "kelly_fraction_half": 0.1949,
+      "kelly_fraction_full": 0.3957,
+      "kelly_fraction_half": 0.1979,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
