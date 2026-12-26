@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Alden Coria",
+    "fighter_b": "Michael Aljarouj",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.759,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 82.77,
+    "fighter_b_pct": 17.23,
+    "draw_pct": 0.75
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 82.77,
+    "fighter_b_pct": 17.23,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 5.05,
+      "Submission": 4.05,
+      "Unanimous Decision": 71.85,
+      "Split/Majority Decision": 1.2
+    },
+    "fighter_b": {
+      "KO/TKO": 4.65,
+      "Submission": 11.75,
+      "Unanimous Decision": 0.45,
+      "Split/Majority Decision": 0.25
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 9.7,
+    "submission_pct": 15.8,
+    "decision_pct": 73.75,
+    "goes_the_distance_pct": 74.5,
+    "expected_fight_minutes": 13.15
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 53,
+      "round_2": 71,
+      "round_3": 58
+    },
+    "fighter_b": {
+      "round_1": 100,
+      "round_2": 106,
+      "round_3": 122
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 82.77,
+      "edge_pct": 30.39,
+      "consensus_edge_pct": 30.39,
+      "kelly_fraction_full": 0.6382,
+      "kelly_fraction_half": 0.3191,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 17.23,
+      "edge_pct": -35.15,
+      "consensus_edge_pct": -35.15,
+      "kelly_fraction_full": -0.7382,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}

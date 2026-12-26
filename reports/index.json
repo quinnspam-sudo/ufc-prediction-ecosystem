@@ -3127,6 +3127,164 @@
         "fighter_b": false
       },
       "report_file": "reports/john-yannis-vs-malcolm-wellmaker.json"
+    },
+    "Toshiomi Kazama vs John Garza": {
+      "win_probability": {
+        "fighter_a_pct": 49.81,
+        "fighter_b_pct": 50.19,
+        "draw_pct": 7.75
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/toshiomi-kazama-vs-john-garza.json"
+    },
+    "Karolina Kowalkiewicz vs Sam Hughes": {
+      "win_probability": {
+        "fighter_a_pct": 50.46,
+        "fighter_b_pct": 49.54,
+        "draw_pct": 7.55
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/karolina-kowalkiewicz-vs-sam-hughes.json"
+    },
+    "Kennedy Nzechukwu vs Elisha Ellison": {
+      "win_probability": {
+        "fighter_a_pct": 58.9,
+        "fighter_b_pct": 41.1,
+        "draw_pct": 5.95
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/kennedy-nzechukwu-vs-elisha-ellison.json"
+    },
+    "Alden Coria vs Michael Aljarouj": {
+      "win_probability": {
+        "fighter_a_pct": 82.77,
+        "fighter_b_pct": 17.23,
+        "draw_pct": 0.75
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/alden-coria-vs-michael-aljarouj.json"
+    },
+    "Ryan Spann vs Louie Sutherland": {
+      "win_probability": {
+        "fighter_a_pct": 82.78,
+        "fighter_b_pct": 17.22,
+        "draw_pct": 0.1
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/ryan-spann-vs-louie-sutherland.json"
+    },
+    "Gilbert Urbina vs Robert Valentin": {
+      "win_probability": {
+        "fighter_a_pct": 57.28,
+        "fighter_b_pct": 42.72,
+        "draw_pct": 0.02,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/gilbert-urbina-vs-robert-valentin.json"
+    },
+    "Gokhan Saricam vs Steven Asplund": {
+      "win_probability": {
+        "fighter_a_pct": 18.45,
+        "fighter_b_pct": 81.55,
+        "draw_pct": 0.0
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/gokhan-saricam-vs-steven-asplund.json"
+    },
+    "Magomed Zaynukov vs Piero Guaylupo": {
+      "win_probability": {
+        "fighter_a_pct": 76.55,
+        "fighter_b_pct": 23.45,
+        "draw_pct": 0.0
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/magomed-zaynukov-vs-piero-guaylupo.json"
+    },
+    "Diego Ferreira vs MarQuel Mederos": {
+      "win_probability": {
+        "fighter_a_pct": 40.95,
+        "fighter_b_pct": 59.05,
+        "draw_pct": 6.1
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/diego-ferreira-vs-marquel-mederos.json"
+    },
+    "Chris Curtis vs Geoff Neal": {
+      "win_probability": {
+        "fighter_a_pct": 33.56,
+        "fighter_b_pct": 66.44,
+        "draw_pct": 5.25
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/chris-curtis-vs-geoff-neal.json"
+    },
+    "Chidi Njokuani vs Ignacio Bahamondes": {
+      "win_probability": {
+        "fighter_a_pct": 73.04,
+        "fighter_b_pct": 26.96,
+        "draw_pct": 3.55
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/chidi-njokuani-vs-ignacio-bahamondes.json"
+    },
+    "Roberto Soldi\u0107 vs Daniel Rodriguez": {
+      "win_probability": {
+        "fighter_a_pct": 61.24,
+        "fighter_b_pct": 38.76,
+        "draw_pct": 0.05,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/roberto-soldi-vs-daniel-rodriguez.json"
+    },
+    "Steve Garcia vs Yair Rodriguez": {
+      "win_probability": {
+        "fighter_a_pct": 48.75,
+        "fighter_b_pct": 51.25,
+        "draw_pct": 6.05
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/steve-garcia-vs-yair-rodriguez.json"
     }
   }
 }

@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Chris Curtis",
+    "fighter_b": "Geoff Neal",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.634,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 33.56,
+    "fighter_b_pct": 66.44,
+    "draw_pct": 5.25
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 33.56,
+    "fighter_b_pct": 66.44,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 10.65,
+      "Submission": 8.4,
+      "Unanimous Decision": 8.4,
+      "Split/Majority Decision": 4.35
+    },
+    "fighter_b": {
+      "KO/TKO": 13.4,
+      "Submission": 4.1,
+      "Unanimous Decision": 38.6,
+      "Split/Majority Decision": 6.85
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 24.05,
+    "submission_pct": 12.5,
+    "decision_pct": 58.2,
+    "goes_the_distance_pct": 63.45,
+    "expected_fight_minutes": 12.25
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 119,
+      "round_2": 139,
+      "round_3": 123
+    },
+    "fighter_b": {
+      "round_1": 120,
+      "round_2": 116,
+      "round_3": 114
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 33.56,
+      "edge_pct": -18.82,
+      "consensus_edge_pct": -18.82,
+      "kelly_fraction_full": -0.3952,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 66.44,
+      "edge_pct": 14.06,
+      "consensus_edge_pct": 14.06,
+      "kelly_fraction_full": 0.2952,
+      "kelly_fraction_half": 0.1476,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}

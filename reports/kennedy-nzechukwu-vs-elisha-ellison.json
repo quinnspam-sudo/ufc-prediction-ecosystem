@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Kennedy Nzechukwu",
+    "fighter_b": "Elisha Ellison",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.561,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 58.9,
+    "fighter_b_pct": 41.1,
+    "draw_pct": 5.95
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 58.9,
+    "fighter_b_pct": 41.1,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 18.8,
+      "Submission": 3.55,
+      "Unanimous Decision": 26.35,
+      "Split/Majority Decision": 6.7
+    },
+    "fighter_b": {
+      "KO/TKO": 15.1,
+      "Submission": 4.6,
+      "Unanimous Decision": 13.85,
+      "Split/Majority Decision": 5.1
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 33.9,
+    "submission_pct": 8.15,
+    "decision_pct": 52.0,
+    "goes_the_distance_pct": 57.95,
+    "expected_fight_minutes": 11.75
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 153,
+      "round_2": 154,
+      "round_3": 140
+    },
+    "fighter_b": {
+      "round_1": 144,
+      "round_2": 130,
+      "round_3": 120
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 58.9,
+      "edge_pct": 6.52,
+      "consensus_edge_pct": 6.52,
+      "kelly_fraction_full": 0.137,
+      "kelly_fraction_half": 0.0685,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 41.1,
+      "edge_pct": -11.29,
+      "consensus_edge_pct": -11.29,
+      "kelly_fraction_full": -0.237,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}
