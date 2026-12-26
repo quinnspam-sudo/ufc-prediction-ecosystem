@@ -5,12 +5,12 @@
     "scheduled_rounds": 3,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 2.713,
+    "avg_rounds_simulated": 2.717,
     "fighter_a_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": true,
-      "withdrawn": false,
-      "injury_note": "King Green Celebrates Opponent's Weight Miss At UFC 332 - Yardbarker",
+      "withdrawn": true,
+      "injury_note": "'I Ran Out of Gas': King Green Reveals He Went Five Days Without Food to Cut 30 Pounds Before UFC 335 Defeat - MMA Sucka",
       "stats_approx": false,
       "needs_real_stats": false
     },
@@ -24,9 +24,9 @@
     }
   },
   "win_probability": {
-    "fighter_a_pct": 61.01,
-    "fighter_b_pct": 38.99,
-    "draw_pct": 1.63,
+    "fighter_a_pct": 60.36,
+    "fighter_b_pct": 39.64,
+    "draw_pct": 2.91,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
@@ -38,35 +38,35 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 8.77,
-      "Submission": 7.93,
-      "Unanimous Decision": 65.64,
-      "Split/Majority Decision": 2.95
+      "KO/TKO": 8.22,
+      "Submission": 7.87,
+      "Unanimous Decision": 61.41,
+      "Split/Majority Decision": 4.57
     },
     "fighter_b": {
-      "KO/TKO": 8.83,
-      "Submission": 2.4,
-      "Unanimous Decision": 0.84,
-      "Split/Majority Decision": 1.01
+      "KO/TKO": 9.01,
+      "Submission": 2.43,
+      "Unanimous Decision": 2.0,
+      "Split/Majority Decision": 1.58
     }
   },
   "fight_level": {
-    "ko_tko_pct": 17.6,
-    "submission_pct": 10.33,
-    "decision_pct": 70.44,
-    "goes_the_distance_pct": 72.07,
-    "expected_fight_minutes": 12.87
+    "ko_tko_pct": 17.23,
+    "submission_pct": 10.3,
+    "decision_pct": 69.56,
+    "goes_the_distance_pct": 72.47,
+    "expected_fight_minutes": 12.9
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 592,
-      "round_2": 560,
-      "round_3": 518
+      "round_1": 579,
+      "round_2": 538,
+      "round_3": 492
     },
     "fighter_b": {
-      "round_1": 374,
-      "round_2": 379,
-      "round_3": 370
+      "round_1": 375,
+      "round_2": 387,
+      "round_3": 382
     }
   },
   "value_betting": {
@@ -74,10 +74,10 @@
       "market_moneyline": -232,
       "market_decimal_odds": 1.431,
       "market_implied_prob_pct": 69.88,
-      "model_win_prob_pct": 61.01,
-      "edge_pct": -8.87,
+      "model_win_prob_pct": 60.36,
+      "edge_pct": -9.52,
       "consensus_edge_pct": -2.84,
-      "kelly_fraction_full": -0.2945,
+      "kelly_fraction_full": -0.3161,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
@@ -87,11 +87,11 @@
       "market_moneyline": 191,
       "market_decimal_odds": 2.91,
       "market_implied_prob_pct": 34.36,
-      "model_win_prob_pct": 38.99,
-      "edge_pct": 4.63,
+      "model_win_prob_pct": 39.64,
+      "edge_pct": 5.28,
       "consensus_edge_pct": -1.4,
-      "kelly_fraction_full": 0.0705,
-      "kelly_fraction_half": 0.0352,
+      "kelly_fraction_full": 0.0804,
+      "kelly_fraction_half": 0.0402,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
