@@ -5,7 +5,7 @@
     "scheduled_rounds": 5,
     "is_title_fight": false,
     "iterations": 10000,
-    "avg_rounds_simulated": 3.737,
+    "avg_rounds_simulated": 3.745,
     "fighter_a_flags": {
       "active_injury": false,
       "missed_weight": false,
@@ -15,18 +15,18 @@
       "needs_real_stats": false
     },
     "fighter_b_flags": {
-      "active_injury": false,
+      "active_injury": true,
       "missed_weight": false,
       "withdrawn": false,
-      "injury_note": "",
+      "injury_note": "Jacqueline Cavalcanti slams Michelle Montague, team for celebration after suffering broken arm; Kayla Harrison responds - MMA Fighting",
       "stats_approx": false,
       "needs_real_stats": false
     }
   },
   "win_probability": {
-    "fighter_a_pct": 42.71,
-    "fighter_b_pct": 57.29,
-    "draw_pct": 0.06,
+    "fighter_a_pct": 42.92,
+    "fighter_b_pct": 57.08,
+    "draw_pct": 0.39,
     "calibration_shrink_applied": 0.3
   },
   "consensus_forecast": {
@@ -38,39 +38,39 @@
   },
   "method_of_victory_matrix": {
     "fighter_a": {
-      "KO/TKO": 11.57,
-      "Submission": 14.09,
-      "Unanimous Decision": 0.0,
-      "Split/Majority Decision": 0.03
+      "KO/TKO": 11.74,
+      "Submission": 14.37,
+      "Unanimous Decision": 0.05,
+      "Split/Majority Decision": 0.13
     },
     "fighter_b": {
-      "KO/TKO": 9.12,
-      "Submission": 23.47,
-      "Unanimous Decision": 41.31,
-      "Split/Majority Decision": 0.35
+      "KO/TKO": 8.64,
+      "Submission": 23.04,
+      "Unanimous Decision": 40.72,
+      "Split/Majority Decision": 0.92
     }
   },
   "fight_level": {
-    "ko_tko_pct": 20.69,
-    "submission_pct": 37.56,
-    "decision_pct": 41.69,
-    "goes_the_distance_pct": 41.75,
-    "expected_fight_minutes": 17.23
+    "ko_tko_pct": 20.38,
+    "submission_pct": 37.41,
+    "decision_pct": 41.82,
+    "goes_the_distance_pct": 42.21,
+    "expected_fight_minutes": 17.28
   },
   "finish_round_distribution": {
     "fighter_a": {
-      "round_1": 577,
-      "round_2": 559,
-      "round_3": 517,
-      "round_4": 486,
-      "round_5": 427
+      "round_1": 580,
+      "round_2": 556,
+      "round_3": 533,
+      "round_4": 499,
+      "round_5": 443
     },
     "fighter_b": {
-      "round_1": 774,
-      "round_2": 674,
-      "round_3": 691,
-      "round_4": 623,
-      "round_5": 497
+      "round_1": 770,
+      "round_2": 669,
+      "round_3": 657,
+      "round_4": 600,
+      "round_5": 472
     }
   },
   "value_betting": {
@@ -78,11 +78,11 @@
       "market_moneyline": 139,
       "market_decimal_odds": 2.39,
       "market_implied_prob_pct": 41.84,
-      "model_win_prob_pct": 42.71,
-      "edge_pct": 0.87,
+      "model_win_prob_pct": 42.92,
+      "edge_pct": 1.08,
       "consensus_edge_pct": -1.76,
-      "kelly_fraction_full": 0.015,
-      "kelly_fraction_half": 0.0075,
+      "kelly_fraction_full": 0.0185,
+      "kelly_fraction_half": 0.0093,
       "model_sees_value": true,
       "consensus_agrees": false,
       "value_bet": false
@@ -91,10 +91,10 @@
       "market_moneyline": -167,
       "market_decimal_odds": 1.599,
       "market_implied_prob_pct": 62.55,
-      "model_win_prob_pct": 57.29,
-      "edge_pct": -5.26,
+      "model_win_prob_pct": 57.08,
+      "edge_pct": -5.46,
       "consensus_edge_pct": -2.63,
-      "kelly_fraction_full": -0.1404,
+      "kelly_fraction_full": -0.1459,
       "kelly_fraction_half": 0.0,
       "model_sees_value": false,
       "consensus_agrees": false,
