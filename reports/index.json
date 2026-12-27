@@ -3285,6 +3285,19 @@
         "fighter_b": false
       },
       "report_file": "reports/steve-garcia-vs-yair-rodriguez.json"
+    },
+    "Jackson McVey vs Douglas da Lapa": {
+      "win_probability": {
+        "fighter_a_pct": 41.41,
+        "fighter_b_pct": 58.59,
+        "draw_pct": 0.0,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/jackson-mcvey-vs-douglas-da-lapa.json"
     }
   }
 }
