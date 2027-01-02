@@ -3298,6 +3298,154 @@
         "fighter_b": false
       },
       "report_file": "reports/jackson-mcvey-vs-douglas-da-lapa.json"
+    },
+    "Damian Piwowarczyk vs Felipe Franco": {
+      "win_probability": {
+        "fighter_a_pct": 53.42,
+        "fighter_b_pct": 46.58,
+        "draw_pct": 7.15
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/damian-piwowarczyk-vs-felipe-franco.json"
+    },
+    "Melissa Mullins vs Smilla Sundell": {
+      "win_probability": {
+        "fighter_a_pct": 92.1,
+        "fighter_b_pct": 7.9,
+        "draw_pct": 0.0
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/melissa-mullins-vs-smilla-sundell.json"
+    },
+    "Ty Miller vs Christopher Alvidrez": {
+      "win_probability": {
+        "fighter_a_pct": 76.21,
+        "fighter_b_pct": 23.79,
+        "draw_pct": 2.9
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/ty-miller-vs-christopher-alvidrez.json"
+    },
+    "Anna Melisano vs Marina Spasi\u0107": {
+      "win_probability": {
+        "fighter_a_pct": 37.36,
+        "fighter_b_pct": 62.64,
+        "draw_pct": 0.0,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/anna-melisano-vs-marina-spasi.json"
+    },
+    "Jamall Emmers vs Ramiro Jimenez": {
+      "win_probability": {
+        "fighter_a_pct": 49.62,
+        "fighter_b_pct": 50.38,
+        "draw_pct": 7.8
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/jamall-emmers-vs-ramiro-jimenez.json"
+    },
+    "Roman Puga vs Ramon Taveras": {
+      "win_probability": {
+        "fighter_a_pct": 82.7,
+        "fighter_b_pct": 17.3,
+        "draw_pct": 0.0
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/roman-puga-vs-ramon-taveras.json"
+    },
+    "Nick Klein vs Trent Miller": {
+      "win_probability": {
+        "fighter_a_pct": 62.11,
+        "fighter_b_pct": 37.89,
+        "draw_pct": 0.0,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/nick-klein-vs-trent-miller.json"
+    },
+    "Yadier del Valle vs Ezra Elliott": {
+      "win_probability": {
+        "fighter_a_pct": 40.93,
+        "fighter_b_pct": 59.07,
+        "draw_pct": 0.0,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/yadier-del-valle-vs-ezra-elliott.json"
+    },
+    "Eric McConico vs Azamat Bekoev": {
+      "win_probability": {
+        "fighter_a_pct": 41.04,
+        "fighter_b_pct": 58.96,
+        "draw_pct": 4.07,
+        "calibration_shrink_applied": 0.3
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/eric-mcconico-vs-azamat-bekoev.json"
+    },
+    "Curtis Blaydes vs Tyrell Fortune": {
+      "win_probability": {
+        "fighter_a_pct": 27.56,
+        "fighter_b_pct": 72.44,
+        "draw_pct": 2.75
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/curtis-blaydes-vs-tyrell-fortune.json"
+    },
+    "Neil Magny vs Daniil Donchenko": {
+      "win_probability": {
+        "fighter_a_pct": 48.95,
+        "fighter_b_pct": 51.05,
+        "draw_pct": 7.45
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/neil-magny-vs-daniil-donchenko.json"
+    },
+    "Pat Sabatini vs Vinicius Oliveira": {
+      "win_probability": {
+        "fighter_a_pct": 49.59,
+        "fighter_b_pct": 50.41,
+        "draw_pct": 7.85
+      },
+      "value_flags": {
+        "fighter_a": false,
+        "fighter_b": false
+      },
+      "report_file": "reports/pat-sabatini-vs-vinicius-oliveira.json"
     }
   }
 }

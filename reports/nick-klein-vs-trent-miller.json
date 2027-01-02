@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Nick Klein",
+    "fighter_b": "Trent Miller",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 10000,
+    "avg_rounds_simulated": 2.196,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 62.11,
+    "fighter_b_pct": 37.89,
+    "draw_pct": 0.0,
+    "calibration_shrink_applied": 0.3
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 90.37,
+    "fighter_b_pct": 9.63,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 11.77,
+      "Submission": 47.08,
+      "Unanimous Decision": 31.52,
+      "Split/Majority Decision": 0.0
+    },
+    "fighter_b": {
+      "KO/TKO": 7.93,
+      "Submission": 1.7,
+      "Unanimous Decision": 0.0,
+      "Split/Majority Decision": 0.0
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 19.7,
+    "submission_pct": 48.78,
+    "decision_pct": 31.52,
+    "goes_the_distance_pct": 31.52,
+    "expected_fight_minutes": 9.27
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 2506,
+      "round_2": 1888,
+      "round_3": 1491
+    },
+    "fighter_b": {
+      "round_1": 423,
+      "round_2": 298,
+      "round_3": 242
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 62.11,
+      "edge_pct": 9.73,
+      "consensus_edge_pct": 37.99,
+      "kelly_fraction_full": 0.2043,
+      "kelly_fraction_half": 0.1022,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 37.89,
+      "edge_pct": -14.49,
+      "consensus_edge_pct": -42.75,
+      "kelly_fraction_full": -0.3043,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value bets and parlays suspended: on point-in-time stats the model doesn't beat the betting market (see reports/backtest_pit.json)."
+  }
+}

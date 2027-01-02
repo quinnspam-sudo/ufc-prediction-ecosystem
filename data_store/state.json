@@ -1,66 +1,6 @@
 {
   "changelog": [
     {
-      "detail": "Alessandro Costa did not win at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Shamil Gaziev did not win at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Tallison Teixeira won at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Aleksandre Topuria did not win at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Santiago Luna won at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Jared Cannonier did not win at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Ikram Aliskerov won at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Kyoji Horiguchi won at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Asu Almabayev did not win at UFC Fight Night: Proch\u00e1zka vs. Stirling (2026-11-21)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "fight_result"
-    },
-    {
-      "detail": "Aljamain Sterling vs Kevin Vallejos: consensus +105 / -120 (7 books)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "odds_update"
-    },
-    {
-      "detail": "Israel Adesanya vs Shara Magomedov: consensus -170 / +136 (6 books)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "odds_update"
-    },
-    {
-      "detail": "Charles Oliveira vs Diego Lopes: consensus -152 / +125 (4 books)",
-      "ts": "2026-11-21T19:20:55+00:00",
-      "type": "odds_update"
-    },
-    {
       "detail": "Alex Pereira: real stats populated (http://ufcstats.com/fighter-details/e5549c82bfb5582d)",
       "ts": "2026-11-21T19:21:20+00:00",
       "type": "ufcstats_scraped"
@@ -2499,6 +2439,66 @@
       "detail": "Roman Kopylov: Adesanya Reveals Suspected Broken Foot Behind Kopylov Defeat - LEADERSHIP Newspapers",
       "ts": "2026-12-28T22:34:11+00:00",
       "type": "health_injury"
+    },
+    {
+      "detail": "Damian Piwowarczyk vs Felipe Franco",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Melissa Mullins vs Smilla Sundell",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Ty Miller vs Christopher Alvidrez",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Anna Melisano vs Marina Spasi\u0107",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Jamall Emmers vs Ramiro Jimenez",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Roman Puga vs Ramon Taveras",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Nick Klein vs Trent Miller",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Yadier del Valle vs Ezra Elliott",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Eric McConico vs Azamat Bekoev",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Curtis Blaydes vs Tyrell Fortune",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Neil Magny vs Daniil Donchenko",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
+    },
+    {
+      "detail": "Pat Sabatini vs Vinicius Oliveira",
+      "ts": "2027-01-02T06:32:24+00:00",
+      "type": "matchup_discovered"
     }
   ],
   "fighters": {
@@ -4304,7 +4304,7 @@
       "withdrawn": false
     },
     "anna-melisano": {
-      "_updated": "2026-07-20T03:00:59+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -4348,6 +4348,7 @@
       "td_acc": 0.0,
       "td_avg": 0.0,
       "td_def": 0.5,
+      "venue_elevation_ft": 2001,
       "weight_class": "Flyweight",
       "withdrawn": false
     },
@@ -4853,7 +4854,7 @@
     },
     "azamat-bekoev": {
       "_injury_from_news": false,
-      "_updated": "2026-11-22T19:44:57+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -6769,6 +6770,57 @@
       "weight_class": "Middleweight",
       "withdrawn": false
     },
+    "christopher-alvidrez": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Christopher Alvidrez",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Christopher Alvidrez",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Welterweight",
+      "withdrawn": false
+    },
     "ciryl-gane": {
       "_updated": "2026-11-15T06:40:07+00:00",
       "active_injury": false,
@@ -7222,6 +7274,57 @@
       "weight_class": "Lightweight",
       "withdrawn": false
     },
+    "curtis-blaydes": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Curtis Blaydes",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Curtis Blaydes",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Heavyweight",
+      "withdrawn": false
+    },
     "dakota-hope": {
       "_updated": "2026-11-01T06:13:14+00:00",
       "active_injury": false,
@@ -7322,6 +7425,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 2001,
       "weight_class": "Middleweight",
+      "withdrawn": false
+    },
+    "damian-piwowarczyk": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Damian Piwowarczyk",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Damian Piwowarczyk",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Light Heavyweight",
       "withdrawn": false
     },
     "damian-rzepecki": {
@@ -7573,6 +7727,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 0.0,
       "weight_class": "Featherweight",
+      "withdrawn": false
+    },
+    "daniil-donchenko": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Daniil Donchenko",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Daniil Donchenko",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Welterweight",
       "withdrawn": false
     },
     "daria-zhelezniakova": {
@@ -8823,7 +9028,7 @@
       "withdrawn": false
     },
     "eric-mcconico": {
-      "_updated": "2026-07-30T03:01:07+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -8868,7 +9073,7 @@
       "td_avg": 0.64,
       "td_def": 0.68,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Middleweight",
       "withdrawn": false
     },
@@ -9227,7 +9432,7 @@
       "withdrawn": false
     },
     "ezra-elliott": {
-      "_updated": "2026-07-20T11:24:53+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -9271,6 +9476,7 @@
       "td_acc": 0.66,
       "td_avg": 12.0,
       "td_def": 1.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Featherweight",
       "withdrawn": false
     },
@@ -9420,7 +9626,7 @@
       "withdrawn": false
     },
     "felipe-franco": {
-      "_updated": "2026-10-11T05:52:43+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -9568,7 +9774,7 @@
     },
     "gabriel-bonfim": {
       "_injury_from_news": false,
-      "_updated": "2026-12-09T11:32:19+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -11535,6 +11741,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 0.0,
       "weight_class": "Lightweight",
+      "withdrawn": false
+    },
+    "jamall-emmers": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Jamall Emmers",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Jamall Emmers",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Featherweight",
       "withdrawn": false
     },
     "jamey-lyn-horth": {
@@ -16403,7 +16660,7 @@
       "withdrawn": false
     },
     "marina-spasi": {
-      "_updated": "2026-08-02T13:01:04+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -16448,7 +16705,7 @@
       "td_avg": 0.0,
       "td_def": 0.5,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Flyweight",
       "withdrawn": false
     },
@@ -17155,6 +17412,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 2001,
       "weight_class": "Flyweight",
+      "withdrawn": false
+    },
+    "melissa-mullins": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Melissa Mullins",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Melissa Mullins",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Bantamweight",
       "withdrawn": false
     },
     "melquizael-costa": {
@@ -18364,7 +18672,7 @@
       "withdrawn": false
     },
     "neil-magny": {
-      "_updated": "2026-07-28T03:01:07+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -18409,7 +18717,7 @@
       "td_avg": 2.17,
       "td_def": 0.55,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Welterweight",
       "withdrawn": false
     },
@@ -18514,7 +18822,7 @@
       "withdrawn": false
     },
     "nick-klein": {
-      "_updated": "2026-11-01T06:13:14+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -19267,6 +19575,57 @@
       "weight_class": "Welterweight",
       "withdrawn": false
     },
+    "pat-sabatini": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Pat Sabatini",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Pat Sabatini",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Featherweight",
+      "withdrawn": false
+    },
     "pavel-andrusca": {
       "_updated": "2026-12-05T20:34:59+00:00",
       "active_injury": false,
@@ -19822,6 +20181,57 @@
       "weight_class": "Flyweight",
       "withdrawn": false
     },
+    "ramiro-jimenez": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Ramiro Jimenez",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Ramiro Jimenez",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Featherweight",
+      "withdrawn": false
+    },
     "ramiz-brahimaj": {
       "_updated": "2026-07-28T03:01:07+00:00",
       "active_injury": false,
@@ -19870,6 +20280,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 0.0,
       "weight_class": "Welterweight",
+      "withdrawn": false
+    },
+    "ramon-taveras": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Ramon Taveras",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Ramon Taveras",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Featherweight",
       "withdrawn": false
     },
     "randy-brown": {
@@ -20525,7 +20986,7 @@
       "withdrawn": false
     },
     "roman-puga": {
-      "_updated": "2026-08-19T13:12:21+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -21080,7 +21541,7 @@
       "withdrawn": false
     },
     "sean-brady": {
-      "_updated": "2026-10-30T22:25:17+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -21481,7 +21942,7 @@
       "withdrawn": false
     },
     "smilla-sundell": {
-      "_updated": "2026-10-15T21:27:23+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -22873,7 +23334,7 @@
       "withdrawn": false
     },
     "trent-miller": {
-      "_updated": "2026-08-04T15:00:53+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -22974,7 +23435,7 @@
       "withdrawn": false
     },
     "ty-miller": {
-      "_updated": "2026-08-04T15:00:53+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -23024,7 +23485,7 @@
       "withdrawn": false
     },
     "tyrell-fortune": {
-      "_updated": "2026-07-25T19:00:44+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -23069,7 +23530,7 @@
       "td_avg": 3.0,
       "td_def": 1.0,
       "trains_at_altitude": false,
-      "venue_elevation_ft": 0.0,
+      "venue_elevation_ft": 2001,
       "weight_class": "Heavyweight",
       "withdrawn": false
     },
@@ -23317,6 +23778,57 @@
       "trains_at_altitude": false,
       "venue_elevation_ft": 0.0,
       "weight_class": "Middleweight",
+      "withdrawn": false
+    },
+    "vinicius-oliveira": {
+      "_updated": "2027-01-02T06:32:24+00:00",
+      "active_injury": false,
+      "age": 30,
+      "career_fights": 12,
+      "career_knockdowns_suffered": 2,
+      "career_ko_wins": 0,
+      "career_sig_strikes_absorbed": 800,
+      "career_sub_wins": 0,
+      "career_wins": 0,
+      "championship_round_fights": 0,
+      "control_time_pct": 0.3,
+      "display_name": "Vinicius Oliveira",
+      "division_move": 0,
+      "fight_date": "",
+      "fight_location_country": "USA",
+      "height_in": 70.0,
+      "home_country": "USA",
+      "injury_note": "",
+      "last_fight_date": "2025-06-01",
+      "missed_weight": false,
+      "name": "Vinicius Oliveira",
+      "needs_stats": true,
+      "reach_in": 72.0,
+      "round_strike_output": [
+        60,
+        58,
+        56,
+        54,
+        52
+      ],
+      "sapm": 4.0,
+      "slpm": 4.0,
+      "stance": "Orthodox",
+      "stats_approx": true,
+      "strike_acc": 0.45,
+      "strike_acc_body": 0.5175,
+      "strike_acc_head": 0.45,
+      "strike_acc_leg": 0.5625,
+      "strike_def": 0.55,
+      "sub_avg": 0.6,
+      "sub_def": 0.65,
+      "sweep_rate": 0.2,
+      "td_acc": 0.4,
+      "td_avg": 1.5,
+      "td_def": 0.65,
+      "trains_at_altitude": false,
+      "venue_elevation_ft": 2001,
+      "weight_class": "Featherweight",
       "withdrawn": false
     },
     "virna-jandiroba": {
@@ -23722,7 +24234,7 @@
       "withdrawn": false
     },
     "yadier-del-valle": {
-      "_updated": "2026-08-04T15:00:53+00:00",
+      "_updated": "2027-01-02T06:32:24+00:00",
       "active_injury": false,
       "age": 30,
       "career_fights": 12,
@@ -25665,7 +26177,7 @@
       "a_ml": 124,
       "b": "gabriel-bonfim",
       "b_ml": -152,
-      "date": "2026-11-08",
+      "date": "2027-01-24",
       "event": "UFC Fight Night: Bonfim vs. Brady",
       "label": "Sean Brady vs Gabriel Bonfim",
       "rounds": 5,
@@ -26527,13 +27039,121 @@
       "label": "Jackson McVey vs Douglas da Lapa",
       "rounds": 3,
       "weight_class": "Middleweight"
+    },
+    {
+      "a": "damian-piwowarczyk",
+      "b": "felipe-franco",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Damian Piwowarczyk vs Felipe Franco",
+      "rounds": 3,
+      "weight_class": "Light Heavyweight"
+    },
+    {
+      "a": "melissa-mullins",
+      "b": "smilla-sundell",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Melissa Mullins vs Smilla Sundell",
+      "rounds": 3,
+      "weight_class": "Bantamweight"
+    },
+    {
+      "a": "ty-miller",
+      "b": "christopher-alvidrez",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Ty Miller vs Christopher Alvidrez",
+      "rounds": 3,
+      "weight_class": "Welterweight"
+    },
+    {
+      "a": "anna-melisano",
+      "b": "marina-spasi",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Anna Melisano vs Marina Spasi\u0107",
+      "rounds": 3,
+      "weight_class": "Flyweight"
+    },
+    {
+      "a": "jamall-emmers",
+      "b": "ramiro-jimenez",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Jamall Emmers vs Ramiro Jimenez",
+      "rounds": 3,
+      "weight_class": "Featherweight"
+    },
+    {
+      "a": "roman-puga",
+      "b": "ramon-taveras",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Roman Puga vs Ramon Taveras",
+      "rounds": 3,
+      "weight_class": "Featherweight"
+    },
+    {
+      "a": "nick-klein",
+      "b": "trent-miller",
+      "date": "2027-01-23",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Nick Klein vs Trent Miller",
+      "rounds": 3,
+      "weight_class": "Middleweight"
+    },
+    {
+      "a": "yadier-del-valle",
+      "b": "ezra-elliott",
+      "date": "2027-01-24",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Yadier del Valle vs Ezra Elliott",
+      "rounds": 3,
+      "weight_class": "Featherweight"
+    },
+    {
+      "a": "eric-mcconico",
+      "b": "azamat-bekoev",
+      "date": "2027-01-24",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Eric McConico vs Azamat Bekoev",
+      "rounds": 3,
+      "weight_class": "Middleweight"
+    },
+    {
+      "a": "curtis-blaydes",
+      "b": "tyrell-fortune",
+      "date": "2027-01-24",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Curtis Blaydes vs Tyrell Fortune",
+      "rounds": 3,
+      "weight_class": "Heavyweight"
+    },
+    {
+      "a": "neil-magny",
+      "b": "daniil-donchenko",
+      "date": "2027-01-24",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Neil Magny vs Daniil Donchenko",
+      "rounds": 3,
+      "weight_class": "Welterweight"
+    },
+    {
+      "a": "pat-sabatini",
+      "b": "vinicius-oliveira",
+      "date": "2027-01-24",
+      "event": "UFC Fight Night: Brady vs. Bonfim",
+      "label": "Pat Sabatini vs Vinicius Oliveira",
+      "rounds": 3,
+      "weight_class": "Featherweight"
     }
   ],
   "meta": {
     "calibration": {
       "shrink": 0.3
     },
-    "last_sync": "2027-01-01T19:57:42+00:00",
+    "last_sync": "2027-01-02T06:33:53+00:00",
     "news_last": {
       "aaron-pico": "2026-12-27T22:21:32.535066+00:00",
       "abdul-hussein": "2026-12-16T21:08:15.822089+00:00",
@@ -26620,6 +27240,7 @@
       "chris-gutierrez": "2026-12-25T22:59:52.049432+00:00",
       "chris-padilla": "2026-12-25T22:59:52.049432+00:00",
       "christian-leroy-duncan": "2026-12-30T06:38:31.576457+00:00",
+      "christopher-alvidrez": "2027-01-02T06:32:24.105465+00:00",
       "ciryl-gane": "2026-12-27T13:26:51.066995+00:00",
       "cody-chovancek": "2026-12-24T22:59:46.121950+00:00",
       "cody-durden": "2026-12-27T13:26:51.066995+00:00",
@@ -26629,13 +27250,16 @@
       "court-mcgee": "2026-12-24T22:59:46.121950+00:00",
       "cristian-p-rez": "2026-12-16T08:38:55.090889+00:00",
       "cristian-perez": "2026-12-22T00:42:01.809774+00:00",
+      "curtis-blaydes": "2027-01-02T06:32:24.105465+00:00",
       "dakota-hope": "2026-12-27T13:26:51.066995+00:00",
       "damian-pinas": "2026-12-25T06:11:35.891490+00:00",
+      "damian-piwowarczyk": "2027-01-02T06:32:24.105465+00:00",
       "damian-rzepecki": "2026-12-16T08:38:55.090889+00:00",
       "damien-anderson": "2026-12-30T19:37:49.904930+00:00",
       "dan-hooker": "2026-12-18T12:53:22.094764+00:00",
       "daniel-rodriguez": "2026-12-21T20:54:40.853316+00:00",
       "daniel-santos": "2026-12-19T12:19:30.019226+00:00",
+      "daniil-donchenko": "2027-01-02T06:32:24.105465+00:00",
       "daria-zhelezniakova": "2026-12-29T07:15:09.351198+00:00",
       "darren-elkins": "2026-12-24T06:14:07.793956+00:00",
       "davey-grant": "2026-12-31T19:54:51.492741+00:00",
@@ -26715,6 +27339,7 @@
       "jai-herbert": "2026-12-29T20:01:31.169620+00:00",
       "jake-matthews": "2026-12-18T12:53:22.094764+00:00",
       "jalin-turner": "2026-12-20T12:26:49.108415+00:00",
+      "jamall-emmers": "2027-01-02T06:32:24.105465+00:00",
       "jamey-lyn-horth": "2026-12-25T13:56:11.715000+00:00",
       "jan-blachowicz": "2026-12-23T13:55:48.155741+00:00",
       "jared-cannonier": "2026-12-15T09:44:33.656719+00:00",
@@ -26827,6 +27452,7 @@
       "mehemmedeli-osmanli": "2026-12-11T15:14:48.744968+00:00",
       "melissa-croden": "2026-12-27T05:52:21.001582+00:00",
       "melissa-gatto": "2026-12-30T19:37:49.904930+00:00",
+      "melissa-mullins": "2027-01-02T06:32:24.105465+00:00",
       "melquizael-costa": "2026-12-30T19:37:49.904930+00:00",
       "merab-dvalishvili": "2026-12-30T19:37:49.904930+00:00",
       "michael-aljarouj": "2026-12-26T06:00:20.636403+00:00",
@@ -26869,6 +27495,7 @@
       "opponent-tba": "2026-12-17T22:09:59.496466+00:00",
       "otari-tanzilovi": "2026-12-31T06:33:05.649168+00:00",
       "ozzy-martin": "2026-12-13T21:45:32.925976+00:00",
+      "pat-sabatini": "2027-01-02T06:32:24.105465+00:00",
       "pavel-andrusca": "2026-12-12T09:40:16.977212+00:00",
       "payton-talbott": "2026-12-28T22:08:19.033751+00:00",
       "petr-yan": "2026-12-31T06:33:05.649168+00:00",
@@ -26880,6 +27507,7 @@
       "quillan-salkilld": "2026-12-18T05:30:20.707030+00:00",
       "rafael-dos-anjos": "2026-12-28T22:08:19.033751+00:00",
       "ramazan-temirov": "2026-12-18T05:30:20.707030+00:00",
+      "ramiro-jimenez": "2027-01-02T06:32:24.105465+00:00",
       "ramiz-brahimaj": "2026-12-20T05:09:48.845532+00:00",
       "randy-brown": "2026-12-21T05:47:02.063789+00:00",
       "ravena-oliveira": "2026-12-20T05:09:48.845532+00:00",
@@ -27057,6 +27685,7 @@
       "chris-gutierrez": "2026-12-31T06:33:07.510025+00:00",
       "chris-padilla": "2026-12-31T06:33:07.510025+00:00",
       "christian-leroy-duncan": "2026-07-15T23:01:08.574882+00:00",
+      "christopher-alvidrez": "2027-01-02T06:32:25.758436+00:00",
       "ciryl-gane": "2026-10-25T20:54:49.742920+00:00",
       "cody-chovancek": "2026-10-02T12:41:58.337045+00:00",
       "cody-durden": "2026-10-24T04:42:05.061519+00:00",
@@ -27068,6 +27697,7 @@
       "cristian-perez": "2026-08-02T03:00:48.387624+00:00",
       "dakota-hope": "2026-10-24T20:53:37.808566+00:00",
       "damian-pinas": "2026-10-02T12:41:58.337045+00:00",
+      "damian-piwowarczyk": "2027-01-02T06:32:25.758436+00:00",
       "damian-rzepecki": "2026-07-26T13:00:45.223146+00:00",
       "damien-anderson": "2026-07-20T11:24:36.395771+00:00",
       "dan-hooker": "2026-10-31T12:39:23.369228+00:00",
@@ -27151,6 +27781,7 @@
       "jai-herbert": "2026-10-04T21:32:16.592460+00:00",
       "jake-matthews": "2026-10-31T12:39:23.369228+00:00",
       "jalin-turner": "2026-07-28T01:01:04.151800+00:00",
+      "jamall-emmers": "2027-01-02T06:32:25.758436+00:00",
       "jamey-lyn-horth": "2026-10-02T22:17:49.649752+00:00",
       "jan-blachowicz": "2026-07-27T09:00:48.864437+00:00",
       "jared-cannonier": "2026-07-15T23:01:08.574882+00:00",
@@ -27263,6 +27894,7 @@
       "mehemmedeli-osmanli": "2026-11-14T06:31:20.890747+00:00",
       "melissa-croden": "2026-10-03T16:25:46.175405+00:00",
       "melissa-gatto": "2026-10-05T05:47:05.228416+00:00",
+      "melissa-mullins": "2027-01-02T06:32:25.758436+00:00",
       "melquizael-costa": "2026-10-26T04:53:34.988609+00:00",
       "merab-dvalishvili": "2026-10-05T05:47:05.228416+00:00",
       "michael-aljarouj": "2027-01-01T19:56:18.143789+00:00",
@@ -27316,7 +27948,9 @@
       "quillan-salkilld": "2026-07-28T03:00:47.803012+00:00",
       "rafael-dos-anjos": "2026-10-01T22:43:57.766362+00:00",
       "ramazan-temirov": "2026-07-20T09:00:53.524154+00:00",
+      "ramiro-jimenez": "2027-01-02T06:32:25.758436+00:00",
       "ramiz-brahimaj": "2026-07-28T03:00:47.803012+00:00",
+      "ramon-taveras": "2027-01-02T06:32:25.758436+00:00",
       "randy-brown": "2026-10-10T21:48:24.717239+00:00",
       "ravena-oliveira": "2026-07-30T01:00:51.274192+00:00",
       "reinier-de-ridder": "2026-08-01T03:00:56.954564+00:00",

@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Damian Piwowarczyk",
+    "fighter_b": "Felipe Franco",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 2000,
+    "avg_rounds_simulated": 2.574,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": true,
+      "needs_real_stats": true
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 53.42,
+    "fighter_b_pct": 46.58,
+    "draw_pct": 7.15
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 53.42,
+    "fighter_b_pct": 46.58,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 17.7,
+      "Submission": 6.05,
+      "Unanimous Decision": 19.5,
+      "Split/Majority Decision": 6.35
+    },
+    "fighter_b": {
+      "KO/TKO": 13.8,
+      "Submission": 2.75,
+      "Unanimous Decision": 19.85,
+      "Split/Majority Decision": 6.85
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 31.5,
+    "submission_pct": 8.8,
+    "decision_pct": 52.55,
+    "goes_the_distance_pct": 59.7,
+    "expected_fight_minutes": 11.86
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 174,
+      "round_2": 170,
+      "round_3": 131
+    },
+    "fighter_b": {
+      "round_1": 116,
+      "round_2": 102,
+      "round_3": 113
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 53.42,
+      "edge_pct": 1.04,
+      "consensus_edge_pct": 1.04,
+      "kelly_fraction_full": 0.0218,
+      "kelly_fraction_half": 0.0109,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 46.58,
+      "edge_pct": -5.8,
+      "consensus_edge_pct": -5.8,
+      "kelly_fraction_full": -0.1218,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value flags suppressed: one or both fighters use placeholder league-average stats. Add real stats in watchlist.json to enable.",
+    "insufficient_data": true
+  }
+}

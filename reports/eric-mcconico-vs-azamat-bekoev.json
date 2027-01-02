@@ -1,0 +1,102 @@
+{
+  "matchup": {
+    "fighter_a": "Eric McConico",
+    "fighter_b": "Azamat Bekoev",
+    "scheduled_rounds": 3,
+    "is_title_fight": false,
+    "iterations": 10000,
+    "avg_rounds_simulated": 2.69,
+    "fighter_a_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    },
+    "fighter_b_flags": {
+      "active_injury": false,
+      "missed_weight": false,
+      "withdrawn": false,
+      "injury_note": "",
+      "stats_approx": false,
+      "needs_real_stats": false
+    }
+  },
+  "win_probability": {
+    "fighter_a_pct": 41.04,
+    "fighter_b_pct": 58.96,
+    "draw_pct": 4.07,
+    "calibration_shrink_applied": 0.3
+  },
+  "consensus_forecast": {
+    "applied": false,
+    "model_weight": 1.0,
+    "fighter_a_pct": 20.12,
+    "fighter_b_pct": 79.88,
+    "market_devig_a_pct": null
+  },
+  "method_of_victory_matrix": {
+    "fighter_a": {
+      "KO/TKO": 10.88,
+      "Submission": 2.52,
+      "Unanimous Decision": 3.56,
+      "Split/Majority Decision": 2.34
+    },
+    "fighter_b": {
+      "KO/TKO": 14.6,
+      "Submission": 2.61,
+      "Unanimous Decision": 54.67,
+      "Split/Majority Decision": 4.75
+    }
+  },
+  "fight_level": {
+    "ko_tko_pct": 25.48,
+    "submission_pct": 5.13,
+    "decision_pct": 65.32,
+    "goes_the_distance_pct": 69.39,
+    "expected_fight_minutes": 12.69
+  },
+  "finish_round_distribution": {
+    "fighter_a": {
+      "round_1": 451,
+      "round_2": 474,
+      "round_3": 415
+    },
+    "fighter_b": {
+      "round_1": 583,
+      "round_2": 556,
+      "round_3": 582
+    }
+  },
+  "value_betting": {
+    "fighter_a": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 41.04,
+      "edge_pct": -11.34,
+      "consensus_edge_pct": -32.26,
+      "kelly_fraction_full": -0.2382,
+      "kelly_fraction_half": 0.0,
+      "model_sees_value": false,
+      "consensus_agrees": false,
+      "value_bet": false
+    },
+    "fighter_b": {
+      "market_moneyline": -110,
+      "market_decimal_odds": 1.909,
+      "market_implied_prob_pct": 52.38,
+      "model_win_prob_pct": 58.96,
+      "edge_pct": 6.58,
+      "consensus_edge_pct": 27.5,
+      "kelly_fraction_full": 0.1382,
+      "kelly_fraction_half": 0.0691,
+      "model_sees_value": true,
+      "consensus_agrees": true,
+      "value_bet": false
+    },
+    "suspended": true,
+    "note": "Value bets and parlays suspended: on point-in-time stats the model doesn't beat the betting market (see reports/backtest_pit.json)."
+  }
+}
